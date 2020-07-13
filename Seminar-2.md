@@ -38,7 +38,6 @@ _Муда, мура, мури — Азбука бережливого произ
 **Дополнительные источники:**
 
 1. [http://www.leaninfo.ru](http://www.leaninfo.ru/2011/07/06/muda-mura-muri-lean-alphabet/)
-2. [http://www.leanopedia.ru](http://www.leanopedia.ru/index.php/%D0%9F%D0%BE%D1%82%D0%B5%D1%80%D0%B8)
 
 > Свои варианты нужно дописать под своей фамилией ниже
 ## ИДБ-17-05 (TBD)
