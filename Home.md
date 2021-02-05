@@ -17,8 +17,8 @@
 <a href="https://github.com/stankin/design-part-2/wiki/lecture14">14</a>
 <a href="https://github.com/stankin/design-part-2/wiki/lecture15">15</a>
 <a href="https://github.com/stankin/design-part-2/wiki/lecture16">16</a>
-<a href="https://github.com/stankin/design-part-2/wiki/lecture15">17</a>
-<a href="https://github.com/stankin/design-part-2/wiki/lecture16">18</a>
+<a href="https://github.com/stankin/design-part-2/wiki/lecture17">17</a>
+<a href="https://github.com/stankin/design-part-2/wiki/lecture18">18</a>
 </summary>
 
 * **Лекции 1-2. Консалтинг в области информационных систем.** [👣](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%209-10%2030.10.2018%20%D0%9A%D0%BE%D0%BD%D1%81%D0%B0%D0%BB%D1%82%D0%B8%D0%BD%D0%B3%20%D0%B2%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%98%D0%A1.pdf)
@@ -47,11 +47,15 @@
 **(?)** 
      * Общепринятая типология информационных систем. Назначение систем классов SCM и CRM.
 **(?)** 
-     * Общепринятая типология информационных систем. Назначение систем классов MPM и MES.
+     * Общепринятая типология информационных систем. Назначение систем классов WMS и TMS.
+**(?)** 
+     * Общепринятая типология информационных систем. Назначение систем классов MES и SCADA.
+**(?)** 
+     * Общепринятая типология информационных систем. Назначение систем классов APS и EAM.
 **(?)** 
      * Общепринятая типология информационных систем. Назначение систем классов MDM и PDM.
 **(?)** 
-     * Общепринятая типология информационных систем. Назначение систем классов WMS и TMS.
+     * Общепринятая типология информационных систем. Назначение систем классов MPM и CPM.
 **(?)** 
 
 * **[Лекция 3-4.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2019-1/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%209-10%2006.03.2019%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9.pdf) Проектирование взаимодействий.**
