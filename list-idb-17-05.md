@@ -1,0 +1,25 @@
+## Список ИДБ-17-05
+
+Сюда нужно вписать адреса личных страниц с отчетами о лабораторных.
+
+- [ ] [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io)
+- [ ] [Айтжанов Алишер](https://github.com/AAAlisher/2xApple.github.io)
+- [ ] [Гордиенко Анна](https://github.com/Beautiful-Bird/Beautiful-Bird.github.io)
+- [ ] [Горланова Анна](https://github.com/GorlanovaAV/gorlanovaAV.github.io)
+- [ ] [Гуров Александр](https://github.com/GurovAA/gurovaa.github.io)
+- [ ] [Дындин Никита](https://github.com/Sw3nk/DyndinNickita.github.io)
+- [ ] [Зурабишвили Николай](https://github.com/Kojimboy/ZurabishviliNikolai.github.io)
+- [ ] [Камышева Марина](https://github.com/KamyshevaMarina/marina.github.io)
+- [ ] [Коршунов Сергей](https://github.com/korshunoffS/korshunoffS.github.io)
+- [ ] [Лазарева Карина](https://github.com/Karina1996/Karina1996.github.io)
+- [ ] [Мазитов Айнур](https://github.com/AirNus/AirNus.github.io)
+- [ ] [Меликян Георгий](https://github.com/GeorgeMelikyan/design.github.io)
+- [ ] [Микешин Сергей](https://github.com/grimrade/mikeshin.github.io)
+- [ ] [Михеева Юлия](https://github.com/juliamikheeva/Mikheeva.github.io.git)
+- [ ] [Муравкин Михаил](https://github.com/morningstar0let/-morningstar0let.github.io)
+- [ ] [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io)
+- [ ] [Парамонов Андрей](https://github.com/aeprmnv/aeprmnv.github.io)
+- [ ] [Талько Станислав](https://github.com/StanislavTalko/StanislavTalko.github.io)
+- [ ] [Торхова Анастасия](https://github.com/torkhunok/torkhova.github.io)
+- [ ] [Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io)
+- [ ] [Шляпкина Кристина](https://github.com/kristyashh/kristyashh.github.io)
