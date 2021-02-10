@@ -6,15 +6,15 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture02 "Предыдущая лекция (2)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture04 "Следующая лекция (4)") 
 
-* [ ] [📝 Идентификация и регистрация объектов и субъектов управления. (https://github.com/stankin/design-part-2/wiki/exam03-1 
+* [ ] [📝 Идентификация и регистрация объектов и субъектов управления.](https://github.com/stankin/design-part-2/wiki/exam03-1 
 "???")
-* [ ] [📝 Понятие инициатора взаимодействия.(https://github.com/stankin/design-part-2/wiki/exam03-2 
+* [ ] [📝 Понятие инициатора взаимодействия.](https://github.com/stankin/design-part-2/wiki/exam03-2 
 "???")
-* [ ] [📝 Понятие и алгоритмы диспетчеризации.(https://github.com/stankin/design-part-2/wiki/exam03-3 
+* [ ] [📝 Понятие и алгоритмы диспетчеризации.](https://github.com/stankin/design-part-2/wiki/exam03-3 
 "???")
-* [ ] [📝 Выталкивающее и втягивающее производство.(https://github.com/stankin/design-part-2/wiki/exam03-4 
+* [ ] [📝 Выталкивающее и втягивающее производство.](https://github.com/stankin/design-part-2/wiki/exam03-4 
 "???")
-* [ ] [📝 Планирование запасов.(https://github.com/stankin/design-part-2/wiki/exam03-5 
+* [ ] [📝 Планирование запасов.](https://github.com/stankin/design-part-2/wiki/exam03-5 
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
