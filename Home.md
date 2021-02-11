@@ -59,7 +59,7 @@
 **(?)** 
 
 * **Лекции 3-4. Проектирование взаимодействий.[👣](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2019-1/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%209-10%2006.03.2019%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9.pdf)**
-   * **[Лекция 3](https://github.com/stankin/design-part-2/wiki/lecture03). Вертикальное и горизонтальное взаимодействия.**
+   * **[Лекция 3](https://github.com/stankin/design-part-2/wiki/lecture03). Вертикальные и горизонтальные взаимодействия.**
      * Идентификация и регистрация объектов и субъектов управления.
 [👣](https://github.com/stankin/design-1/wiki/%D0%91%D0%B8%D0%BB%D0%B5%D1%82-7)
 **(?)** 
