@@ -3,7 +3,7 @@
 **[📖 Лекция 4 (20). Управление сроками.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_04_20210215.pdf 
 "Презентация к лекции")**
 
-[◀️](https://github.com/stankin/design-part-2/wiki/lecture02 "Предыдущая лекция (3)") **СОДЕРЖАНИЕ (рефераты)**
+[◀️](https://github.com/stankin/design-part-2/wiki/lecture03 "Предыдущая лекция (3)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture04 "Следующая лекция (5)") 
 
 * [ ] [📝 Иерархическая структура работ и сетевое планирование.](https://github.com/stankin/design-part-2/wiki/exam04-1 
