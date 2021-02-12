@@ -20,4 +20,4 @@
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
-* [💬 https://github.com/stankin/design-part-1/wiki/sem1 "Семинар 1, осень")
+* [💬 Семинар "Целеполагание в анализе, проектировании, проектах"](https://github.com/stankin/design-part-1/wiki/sem1 "Семинар 1, осень")
