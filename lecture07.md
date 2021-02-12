@@ -1,0 +1,23 @@
+**Лекции 7-8. Структурно-функциональные модели (IDEF0).**
+
+**[📖 Лекция 7 (23). Семантика нотации IDEF0.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_07_20210315.pdf 
+"Презентация к лекции")**
+
+[◀️](https://github.com/stankin/design-part-2/wiki/lecture06 "Предыдущая лекция (6)") **СОДЕРЖАНИЕ (рефераты)**
+[▶️](https://github.com/stankin/design-part-2/wiki/lecture08 "Следующая лекция (8)") 
+
+* [ ] [📝 Понятия черного и белого ящика в моделировании.](https://github.com/stankin/design-part-2/wiki/exam07-1 
+"???")
+* [ ] [📝 Основные элементы графического языка IDEF0.](https://github.com/stankin/design-part-2/wiki/exam07-2 
+"???")
+* [ ] [📝 Декомпозиция и обобщение блоков и потоков.](https://github.com/stankin/design-part-2/wiki/exam07-3 
+"???")
+* [ ] [📝 Отношения между блоками одной диаграммы.](https://github.com/stankin/design-part-2/wiki/exam07-4 
+"???")
+* [ ] [📝 Отношения между блоками различных диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-5 
+"???")
+* [ ] [📝 Формальные правила построения и оформления диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-6
+"???")
+
+**ДОПОЛНИТЕЛЬНО**
+* [💬 https://github.com/stankin/design-part-1/wiki/sem1 "Семинар 1, осень")
