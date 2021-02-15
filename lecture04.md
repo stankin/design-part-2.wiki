@@ -4,7 +4,7 @@
 "Презентация к лекции")**
 
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture03 "Предыдущая лекция (3)") **СОДЕРЖАНИЕ (рефераты)**
-[▶️](https://github.com/stankin/design-part-2/wiki/lecture04 "Следующая лекция (5)") 
+[▶️](https://github.com/stankin/design-part-2/wiki/lecture05 "Следующая лекция (5)") 
 
 * [ ] [📝 Иерархическая структура работ и сетевое планирование.](https://github.com/stankin/design-part-2/wiki/exam04-1 
 "???")
