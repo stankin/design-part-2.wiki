@@ -15,7 +15,7 @@
 - [ ] [Мазитов Айнур](https://github.com/AirNus/AirNus.github.io)
 - [ ] [Меликян Георгий](https://github.com/GeorgeMelikyan/design.github.io)
 - [ ] [Микешин Сергей](https://github.com/grimrade/mikeshin.github.io)
-- [ ] [Михеева Юлия](https://github.com/juliamikheeva/Mikheeva.github.io.git)
+- [x] [Михеева Юлия](https://github.com/juliamikheeva/Mikheeva.github.io/wiki/Курсовая-работа)
 - [ ] [Муравкин Михаил](https://github.com/morningstar0let/-morningstar0let.github.io)
 - [ ] [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io)
 - [ ] [Парамонов Андрей](https://github.com/aeprmnv/aeprmnv.github.io)
