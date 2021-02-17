@@ -9,7 +9,7 @@
 - [ ] [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io)
 - [ ] [Журкин Павел](https://github.com/OvrClock74/ZhurkinPA.github.io)
 - [ ] [Кадосин Антон](https://github.com/KIllyzard/Kadosin.io)
-- [х] [Кайкова Ирина](https://github.com/IrinaKaykova/kaikovaaIV.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82/_edit)
+- [ ] [Кайкова Ирина](https://github.com/IrinaKaykova/kaikovaaIV.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82/_edit)
 - [ ] [Поздеев Виктор](https://github.com/viktorpozdeev/-viktorpozdeev-.github.io)
 - [ ] [Руденко Антон](https://github.com/Ant0nRudenk0/rudenko.github.io)
 - [ ] [Федотов Николай](https://github.com/FedNickS/fedotov.github.io)
