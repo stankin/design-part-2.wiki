@@ -21,5 +21,5 @@
 - [ ] [Парамонов Андрей](https://github.com/aeprmnv/aeprmnv.github.io)
 - [ ] [Талько Станислав](https://github.com/StanislavTalko/StanislavTalko.github.io)
 - [ ] [Торхова Анастасия](https://github.com/torkhunok/torkhova.github.io)
-- [ ] [Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io)
+- [x] [Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 - [ ] [Шляпкина Кристина](https://github.com/kristyashh/kristyashh.github.io)
