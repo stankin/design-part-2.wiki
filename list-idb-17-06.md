@@ -2,7 +2,7 @@
 Сюда необходимо вписать адреса личных страниц с отчетами о лабораторных.
 
 ### А
-- [ ] [Волков А.С.](https://github.com/alexvolk228/VolkovAlexey.github.io)
+- [ ] [Волков А.С.](https://github.com/alexvolk228/VolkovAlexey.github.io/tree/master/Course%20project)
 - [ ] [Иванкин Ф.А.](https://github.com/Fedosds/projectivity)
 - [ ] [Клычков И.А.](https://github.com/WonderTruffle/Klychkov.github.io)
 - [ ] [Кузьмина В.А.](https://github.com/kereunk/KuzminaValeriya.github.io)
