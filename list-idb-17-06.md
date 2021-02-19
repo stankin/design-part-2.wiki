@@ -5,7 +5,7 @@
 - [ ] [Волков А.С.](https://github.com/alexvolk228/VolkovAlexey.github.io/tree/master/Course%20project)
 - [ ] [Иванкин Ф.А.](https://github.com/Fedosds/projectivity/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 - [ ] [Клычков И.А.](https://github.com/WonderTruffle/Klychkov.github.io)
-- [ ] [Кузьмина В.А.](https://github.com/kereunk/KuzminaValeriya.github.io/wiki/%D0%92%D0%9A%D0%A0)
+- [x] [Кузьмина В.А.](https://github.com/kereunk/KuzminaValeriya.github.io/wiki/%D0%92%D0%9A%D0%A0)
 - [ ] [Куличкина Ю.О.](https://github.com/kulichkinayuliya/kulichkinayuliya.github.io)
 - [ ] [Максимова О.В.](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
 - [ ] [Мельникова В.В.](https://github.com/MelnikovaVV/vladavlada.github.io)
