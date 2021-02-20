@@ -20,6 +20,6 @@
 - [ ] [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io)
 - [ ] [Парамонов Андрей](https://github.com/aeprmnv/aeprmnv.github.io)
 - [x] [Талько Станислав](https://github.com/StanislavTalko/StanislavTalko.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
-- [ ] [Торхова Анастасия](https://github.com/torkhunok/torkhova.github.io)
+- [x] [Торхова Анастасия](https://github.com/torkhunok/torkhova.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 - [x] [Шерматова Милена](https://github.com/MilenaShermatova/MilenaShermatova.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 - [x] [Шляпкина Кристина](https://github.com/kristyashh/kristyashh.github.io/wiki/Курсовой-проект)
