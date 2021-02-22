@@ -6,7 +6,17 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture10 "Предыдущая лекция (10)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture12 "Следующая лекция (12)") 
 
-* [ ] [📝 Понятие базы данных.](https://github.com/stankin/design-part-2/wiki/exam11-1 
+* [ ] [📝 Понятия информационного обеспечения и информационной базы.](https://github.com/stankin/design-part-2/wiki/exam11-1 
+"???")
+* [ ] [📝 Понятия базы и структуры данных.](https://github.com/stankin/design-part-2/wiki/exam11-2 
+"???")
+* [ ] [📝 Категории информации в автоматизированных системах.](https://github.com/stankin/design-part-2/wiki/exam11-3 
+"???")
+* [ ] [📝 Понятие независимости программ от данных.](https://github.com/stankin/design-part-2/wiki/exam11-4 
+"???")
+* [ ] [📝 Системы управления базами данных (СУБД, DBMS).](https://github.com/stankin/design-part-2/wiki/exam11-5 
+"???")
+* [ ] [📝 Языки определения (DDL) и манипулирования (DML) данными.](https://github.com/stankin/design-part-2/wiki/exam11-6 
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
