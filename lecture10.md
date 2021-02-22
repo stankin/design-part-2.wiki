@@ -6,15 +6,15 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture09 "Предыдущая лекция (9)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture11 "Следующая лекция (11)") 
 
-* [ ] [📝 Понятие комплексной модели и ее особенности.](https://github.com/stankin/design-part-2/wiki/exam09-1 
+* [ ] [📝 Понятие комплексной модели и ее особенности.](https://github.com/stankin/design-part-2/wiki/exam10-1 
 "???")
-* [ ] [📝 Концептуальная и логическая целостность систем.](https://github.com/stankin/design-part-2/wiki/exam09-1 
+* [ ] [📝 Концептуальная и логическая целостность систем.](https://github.com/stankin/design-part-2/wiki/exam10-2 
 "???")
-* [ ] [📝 Концепция зрелости процессов в методологии CMMI.](https://github.com/stankin/design-part-2/wiki/exam09-1 
+* [ ] [📝 Концепция зрелости процессов в методологии CMMI.](https://github.com/stankin/design-part-2/wiki/exam10-3 
 "???")
-* [ ] [📝 Понятие и способы обеспечения организационной интероперабельности систем.](https://github.com/stankin/design-part-2/wiki/exam09-1 
+* [ ] [📝 Понятие и способы обеспечения организационной интероперабельности систем.](https://github.com/stankin/design-part-2/wiki/exam10-4 
 "???")
-* [ ] [📝 Понятие и способы обеспечения семантической интероперабельности систем.](https://github.com/stankin/design-part-2/wiki/exam09-1 
+* [ ] [📝 Понятие и способы обеспечения семантической интероперабельности систем.](https://github.com/stankin/design-part-2/wiki/exam10-5 
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
