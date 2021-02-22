@@ -16,7 +16,7 @@
 "???")
 * [ ] [📝 Системы управления базами данных (СУБД, DBMS).](https://github.com/stankin/design-part-2/wiki/exam11-5 
 "???")
-* [ ] [📝 Языки определения (DDL) и манипулирования (DML) данными.](https://github.com/stankin/design-part-2/wiki/exam11-6 
+* [ ] [📝 Языки определения (DDL), управления (DCL) и манипулирования (DML) данными.](https://github.com/stankin/design-part-2/wiki/exam11-6 
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
