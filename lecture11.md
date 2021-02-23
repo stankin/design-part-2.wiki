@@ -20,3 +20,6 @@
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
+[📑 Проектирование данных и взаимодействия](https://github.com/stankin/design-part-1/wiki/lecture06 "Лекция 06")
+[📑 Понятия исполнительного устройства и очереди в системе массового обслуживания.](https://github.com/stankin/design-part-1/wiki/lecture12 "Лекция 12")
+[📑 Архитектурные ограничения на тестирование и испытания.](https://github.com/stankin/design-part-1/wiki/lecture16 "Лекция 16")
