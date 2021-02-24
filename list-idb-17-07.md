@@ -2,7 +2,7 @@
 Сюда необходимо вписать адреса личных страниц с отчетами о лабораторных.
 
 А
-- [ ] [Бороздин Никита](https://github.com/oyway6173/borozdin.github.io/wiki/Курсовой-проект)
+- [x] [Бороздин Никита](https://github.com/oyway6173/borozdin.github.io/wiki/Курсовой-проект)
 - [ ] [Вебер Виктория](https://github.com/viveber/VeberVA)
 - [ ] [Гулан Адриан](https://github.com/NAME/NAME.github.io)
 - [ ] [Ефремов Александр](https://github.com/SirAlek/EfremovAS.github.io)
