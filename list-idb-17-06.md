@@ -17,7 +17,7 @@
 ### Б
 - [ ] [Журавлев Д.А.](https://github.com/ZhuravlevD/projectIS)
 - [ ] [Иванов А.Э.](https://github.com/Artyom-Ivanov627/labs)
-- [ ] [Медведев И.Ф.](https://github.com/IlyaMedvedew/Medvedew.github.io)
+- [ ] [Медведев И.Ф.](https://github.com/IlyaMedvedew/Medvedew.github.io/wiki/Курсовой-проект)
 - [ ] [Молдобаев И.С.](https://github.com/imoldobaew/imoldobaew.github.io)
 - [ ] [Мулляминов Р.З.](https://github.com/roman-zm/roman-zm.github.io)
 - [ ] [Никитин Г.А.](https://github.com/vivatgeorge/nikitin)
