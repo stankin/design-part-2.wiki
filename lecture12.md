@@ -33,3 +33,18 @@
 * [💻 Автоматическая генерация диаграмм объектов.](https://plantuml.com/ru/object-diagram "PlantUML - Object Diagram")
 * [💻 Автоматическая генерация диаграмм компонентов.](https://plantuml.com/ru/component-diagram "PlantUML - Component Diagram")
 * [💻 Автоматическая генерация диаграмм развертывания.](https://plantuml.com/ru/deployment-diagram "PlantUML - Deployment Diagram")
+* [📑 Топология информационных систем.](https://github.com/stankin/design-part-1/wiki/lecture13 "Лекция")
+* [📝 Понятия класса и объекта в объектно-ориентированном подходе, их семантическое соответствие понятиям реляционной алгебры.](https://github.com/stankin/design-2019/wiki/exam_01)
+* [📝 Основные синтаксические конструкции языка разметки XML и правила их использования.](https://github.com/stankin/design-2019/wiki/exam_09 "Реферат")
+* [📝 Понятие комплексного типа данных, способы его описания в формате XSD и использования при проектировании прикладных программных интерфейсов. (API).](https://github.com/stankin/design-2019/wiki/exam_23 "Реферат")
+* [📝 Основные синтаксические конструкции языка JSON, назначение и варианты использования.](https://github.com/stankin/design-2019/wiki/exam_10 "Реферат")
+* [📝 Возможности и ограничения прямых и обратных преобразований форматов XML и JSON.](https://github.com/stankin/design-2019/wiki/exam_15 "Реферат")
+* [📝 Локальные, удаленные и распределенные базы данных.](https://github.com/stankin/design-part-1/wiki/exam16-1
+"Сахабетдинов Марат") 
+* [📝 Простые и распределенные транзакции.](https://github.com/stankin/design-part-1/wiki/exam16-2
+"Сичинава Марк") 
+* [📝 Распределенные реестры и технологии блокчейн.](https://github.com/stankin/design-part-1/wiki/exam16-3
+"Шалаев Данил")
+* [📝 Понятия блокировки и конфликта транзакций.](https://github.com/stankin/design-part-1/wiki/exam16-4
+"Петров Никита")
+* [📑 Локальные базы данных браузера (IndexedDB)](https://learn.javascript.ru/indexeddb "Современный учебник JavaScript")
