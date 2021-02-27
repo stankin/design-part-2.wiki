@@ -36,6 +36,7 @@
 * [💻 Автоматическая генерация диаграмм объектов.](https://plantuml.com/ru/object-diagram "PlantUML - Object Diagram")
 * [💻 Автоматическая генерация диаграмм компонентов.](https://plantuml.com/ru/component-diagram "PlantUML - Component Diagram")
 * [💻 Автоматическая генерация диаграмм развертывания.](https://plantuml.com/ru/deployment-diagram "PlantUML - Deployment Diagram")
+* [💻 Автоматическая генерация диаграмм последовательности.](https://plantuml.com/ru/sequence-diagram "PlantUML - Sequence Diagram")
 * [📑 Топология информационных систем.](https://github.com/stankin/design-part-1/wiki/lecture13 "Лекция")
 * [📝 Понятия класса и объекта в объектно-ориентированном подходе, их семантическое соответствие понятиям реляционной алгебры.](https://github.com/stankin/design-2019/wiki/exam_01)
 * [📝 Основные синтаксические конструкции языка разметки XML и правила их использования.](https://github.com/stankin/design-2019/wiki/exam_09 "Реферат")
