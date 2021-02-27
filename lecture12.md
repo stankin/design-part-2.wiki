@@ -27,6 +27,9 @@
 * [ ] [📝 Проектирование размещения программных и информационных средств с использованием диаграмм развертывания (UML Deployment Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-7 
 "???")
 [👣](https://github.com/stankin/design-2019/wiki/exam_22)
+* [ ] [📝 Проектирование и тюнинг взаимодействия программных и информационных средств с использованием диаграмм последовательности (UML Sequence Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-8 
+"???")
+[👣](https://github.com/stankin/design-2019/wiki/exam_02)
 
 **ДОПОЛНИТЕЛЬНО**
 * [💻 Автоматическая генерация диаграмм классов.](https://plantuml.com/ru/class-diagram "PlantUML - Class Diagram")
