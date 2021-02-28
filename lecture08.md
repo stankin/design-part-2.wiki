@@ -6,8 +6,6 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture07 "Предыдущая лекция (6)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture09 "Следующая лекция (8)") 
 
-* [ ] [📝 Понятия черного и белого ящика в моделировании.](https://github.com/stankin/design-part-2/wiki/exam07-1 
-"???")
 * [ ] [📝 Понятия деятельности, управления, механизма.](https://github.com/stankin/design-part-2/wiki/exam08-1 
 "???")
 * [ ] [📝 Понятия материального и информационного потоков.](https://github.com/stankin/design-part-2/wiki/exam08-2 
