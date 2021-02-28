@@ -1,0 +1,22 @@
+**Лекции 13-14. Проектирование по шаблонам (паттернам).**
+
+**[📖 Лекция 13 (29). Шаблоны проектирования систем.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_13_20210405.pdf 
+"Презентация к лекции")**
+
+[◀️](https://github.com/stankin/design-part-2/wiki/lecture12 "Предыдущая лекция (12)") **СОДЕРЖАНИЕ (рефераты)**
+[▶️](https://github.com/stankin/design-part-2/wiki/lecture14 "Следующая лекция (14)") 
+
+* [ ] [📝 Шаблоны моделирования процессов и событий.](https://github.com/stankin/design-part-2/wiki/exam13-1 
+"???")
+* [ ] [📝 Шаблоны решения изобретательских задач.](https://github.com/stankin/design-part-2/wiki/exam13-2 
+"???")
+* [ ] [📝 Шаблоны фреймворков.](https://github.com/stankin/design-part-2/wiki/exam13-3 
+"???")
+* [ ] [📝 Функциональные и архитектурные шаблоны.](https://github.com/stankin/design-part-2/wiki/exam13-4 
+"???")
+* [ ] [📝 Шаблоны цифровизации.](https://github.com/stankin/design-part-2/wiki/exam13-5 
+"???")
+
+**ДОПОЛНИТЕЛЬНО**
+* [📑 Проектирование программного продукта.](https://github.com/stankin/design-part-1/wiki/lecture08 "Лекция")
+* [📝 Понятия фреймворка и метамодели.](https://github.com/stankin/design-part-1/wiki/exam08-6)
