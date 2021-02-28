@@ -1,0 +1,20 @@
+**Лекции 15-16. Проектирование интеграционных решений.**
+
+**[📖 Лекция 16 (32). Технологии хранилищ данных.](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_16_20210412.pdf 
+"Презентация к лекции")**
+
+[◀️](https://github.com/stankin/design-part-2/wiki/lecture15 "Предыдущая лекция (15)") **СОДЕРЖАНИЕ (рефераты)**
+[▶️](https://github.com/stankin/design-part-2/wiki/lecture17 "Следующая лекция (17)") 
+
+* [ ] [📝 Понятие и модели хранилищ данных (DWH).](https://github.com/stankin/design-part-2/wiki/exam16-1 
+"???")
+* [ ] [📝 Понятия и методы извлечения, очистки и обогащения данных.](https://github.com/stankin/design-part-2/wiki/exam16-2 
+"???")
+* [ ] [📝 Понятия нормализации и дедупликации.](https://github.com/stankin/design-part-2/wiki/exam16-3 
+"???")
+* [ ] [📝 Технологии извлечения, преобразования, загрузки (ETL).](https://github.com/stankin/design-part-2/wiki/exam16-4 
+"???")
+* [ ] [📝 Понятие и технологии обработки больших данных..](https://github.com/stankin/design-part-2/wiki/exam16-5 
+"???")
+
+**ДОПОЛНИТЕЛЬНО**
