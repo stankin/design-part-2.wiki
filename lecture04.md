@@ -16,8 +16,8 @@
 "???")
 * [ ] [📝 Планирование и проведение совещаний.](https://github.com/stankin/design-part-2/wiki/exam04-5 
 "???")
-* [ ] [📝 Управление личным временем (персональный тайм-менеджмент).](https://github.com/stankin/design-part-2/wiki/exam04-6 
-"???")
+* [x] [📝 Управление личным временем (персональный тайм-менеджмент).](https://github.com/stankin/design-part-2/wiki/exam04-6 
+"Лазарева")
 
 **ДОПОЛНИТЕЛЬНО**
 * [💬 Понятие управления личным временем](https://github.com/stankin/inet-2019/wiki/pedagogical11 "Реферат")
