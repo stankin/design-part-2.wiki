@@ -24,3 +24,6 @@ _**Антипаттерн** — это часто встречающиеся о�
 
 > Свои варианты нужно записать в [разделе 9.3 курсового проекта](https://github.com/stankin/design-part-2/wiki/cp-template)
 
+> Пример 
+
+![Антипаттерны](https://lh3.googleusercontent.com/aWy0d15hBRj9502mNBSn839qNhWcSyJDEu6OWTzrSlP1HerjpHMmmaGa1BR9cCptWeZG=s88)
