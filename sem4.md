@@ -26,4 +26,3 @@ _**Антипаттерн** — это часто встречающиеся о�
 
 > Пример 
 
-![Антипаттерны](https://lh3.googleusercontent.com/aWy0d15hBRj9502mNBSn839qNhWcSyJDEu6OWTzrSlP1HerjpHMmmaGa1BR9cCptWeZG=s88)
