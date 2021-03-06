@@ -21,4 +21,6 @@
 
 **ДОПОЛНИТЕЛЬНО**
 * [📑 Проектирование программного продукта.](https://github.com/stankin/design-part-1/wiki/lecture08 "Лекция")
-* [📝 Понятия фреймворка и метамодели.](https://github.com/stankin/design-part-1/wiki/exam08-6)
+* [📝 Понятия фреймворка и метамодели.](https://github.com/stankin/design-part-1/wiki/exam08-6 "Реферат")
+* [📑 Расширенный анализ требований. Иллюстрированные сценарии и прототипы.](https://www.intuit.ru/studies/courses/2188/174/lecture/4730?page=2 "Лекция интуит")
+* [📃 Умное производство. Двойники цифровые производства.](http://docs.cntd.ru/document/1200174728 "Предварительный национальный стандарт")
