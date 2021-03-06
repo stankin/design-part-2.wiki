@@ -16,5 +16,6 @@
 **Дополнительно:**
 * [🎦 Азбука бережливого производства](http://www.leaninfo.ru/2011/07/06/muda-mura-muri-lean-alphabet/)
 * [💬 Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/sem1 "Семинар")
+* [💬 Антипаттерны](https://github.com/stankin/design-part-2/wiki/sem4 "Семинар")
 
 ## Свои варианты нужно записать в разделе 9.2 [курсового проекта](https://github.com/stankin/design-part-2/wiki/cp-template), а также использовать при расчетах [эффекта](https://github.com/stankin/design-part-2/wiki/interpret_model) от предлагаемого проекта автоматизации.
