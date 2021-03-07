@@ -14,8 +14,8 @@
 "???")
 * [ ] [📝 Планирование сроков в гибкой разработке программных средств.](https://github.com/stankin/design-part-2/wiki/exam04-4 
 "???")
-* [ ] [📝 Планирование и проведение совещаний.](https://github.com/stankin/design-part-2/wiki/exam04-5 
-"???")
+* [x] [📝 Планирование и проведение совещаний.](https://github.com/stankin/design-part-2/wiki/exam04-5 
+"Шляпкина")
 * [x] [📝 Управление личным временем (персональный тайм-менеджмент).](https://github.com/stankin/design-part-2/wiki/exam04-6 
 "Лазарева")
 
