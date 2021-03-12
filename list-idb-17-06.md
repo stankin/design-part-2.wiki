@@ -24,4 +24,4 @@
 - [ ] [Остапюк В.А.](https://github.com/PQlavka/victor.github.io)
 - [ ] [Петров Н.О.](https://github.com/NAME/NAME.github.io)
 - [ ] [Силавский Б.В.](https://github.com/BorisSilav/proektirovanie)
-- [ ] [Сомова Е.В.](https://github.com/liza-somova/project_somova)
+- [ ] [Сомова Е.В.](https://github.com/liza-somova/project_somova/wiki/Курсовой-проект)
