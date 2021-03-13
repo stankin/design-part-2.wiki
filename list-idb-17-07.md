@@ -3,7 +3,7 @@
 
 А
 - [x] [Бороздин Никита](https://github.com/oyway6173/borozdin.github.io/wiki/Курсовой-проект)
-- [ ] [Вебер Виктория](https://github.com/viveber/VeberVA)
+- [x] [Вебер Виктория](https://github.com/viveber/VeberVA/wiki/Курсовой-проект)
 - [ ] [Гулан Адриан](https://github.com/NAME/NAME.github.io)
 - [ ] [Ефремов Александр](https://github.com/SirAlek/EfremovAS.github.io)
 - [ ] [Жиделев Илья](https://github.com/zomb009/Jidelev.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
