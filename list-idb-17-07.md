@@ -18,9 +18,9 @@
 Б
 - [ ] [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io)
 - [ ] [Логачева Анна](https://github.com/Logacheva-Anna/LogachevaAnna.github.io)
-- [ ] [Сичинава Марк](https://github.com/igads3d/digizon.github.io)
-- [ ] [Смирнов Глеб](https://github.com/Notespeak/projectmanagement)
-- [ ] [Сурков Кирилл](https://github.com/Spammen/Laba)
+- [x] [Сичинава Марк](https://github.com/igads3d/digizon.github.io)
+- [x] [Смирнов Глеб](https://github.com/Notespeak/projectmanagement)
+- [x] [Сурков Кирилл](https://github.com/Spammen/Laba)
 - [ ] [Сыпачев Андрей](https://github.com/KomaR1/Stonks) 
 - [ ] [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
 - [ ] [Шаров Михаил](https://github.com/NAME/NAME.github.io)
