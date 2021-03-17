@@ -19,3 +19,5 @@
 
 **ДОПОЛНИТЕЛЬНО**
 * [💬 Технический комитет 164 «Искусственный интеллект»](https://www.rvc.ru/eco/expertise/tc164/)
+* [📑 Архитектурные ограничения на тестирование и испытания](https://github.com/stankin/design-part-1/wiki/lecture16 "Лекция 16, осень")
+* [💬 Циклы ажиотажа (Hype Cycle for Emerging Technologies)](https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:Gartner_Hype_Cycle_for_Emerging_Technologies_(%D0%A6%D0%B8%D0%BA%D0%BB_%D0%B7%D1%80%D0%B5%D0%BB%D0%BE%D1%81%D1%82%D0%B8_%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9_Gartner))
