@@ -18,3 +18,6 @@
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
+* [💻 Введение в браузерные события](https://learn.javascript.ru/introduction-browser-events "Лекция по JavaScript")
+* [📃 Информационные системы как системы массового обслуживания.](https://github.com/stankin/design-part-1/wiki/lecture11 "Лекция 11, осень")
+* [📃 Понятия исполнительного устройства и очереди в системе массового обслуживания.](https://github.com/stankin/design-part-1/wiki/lecture12 "Лекция 12, осень")
