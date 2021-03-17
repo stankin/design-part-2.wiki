@@ -24,3 +24,7 @@
 * [📝 Понятия фреймворка и метамодели.](https://github.com/stankin/design-part-1/wiki/exam08-6 "Реферат")
 * [📑 Расширенный анализ требований. Иллюстрированные сценарии и прототипы.](https://www.intuit.ru/studies/courses/2188/174/lecture/4730?page=2 "Лекция интуит")
 * [📃 Умное производство. Двойники цифровые производства.](http://docs.cntd.ru/document/1200174728 "Предварительный национальный стандарт")
+* [📃 Теория ограничений (Theory of constraints, TOC)](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D0%B9 "Статья в Википедии")
+* [🎦 Эффективность неэффективности](https://www.youtube.com/watch?v=XDF02KmgJFE "Ролик М.Дорофеева")
+* [💬 Теория ограничений для дистрибуции (купите "свой" кадиллак)](http://www.goldratt.ee/ru/vene_link8.htm "Кейс")
+* [💬 Взаимодействие подразделений при решении задачи управления ассортиментом](https://upr.ru/article/krasnaya-agidel-blesk-i-nisheta-upravlencheskogo-ucheta-chast-1-dostizheniya-tradicionnogo-ucheta/ "Учебный кейс А.Мицкевича")
