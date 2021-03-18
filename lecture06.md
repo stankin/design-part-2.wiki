@@ -7,7 +7,7 @@
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture07 "Следующая лекция (7)") 
 
 * [ ] [📝 Понятия системной и программной инженерии.](https://github.com/stankin/design-part-2/wiki/exam06-1 
-"???")
+"???") [Вебер](https://github.com/viveber/VeberVA)
 * [ ] [📝 Инженерия в разработке, управляемая моделями (MDD).](https://github.com/stankin/design-part-2/wiki/exam06-2 
 "???")
 * [ ] [📝 Инженерия в разработке, управляемой функциональностью (FDD)](https://github.com/stankin/design-part-2/wiki/exam06-3
