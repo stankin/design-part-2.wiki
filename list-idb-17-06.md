@@ -10,7 +10,7 @@
 - [ ] [Максимова О.В.](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
 - [ ] [Мельникова В.В.](https://github.com/MelnikovaVV/vladavlada.github.io)
 - [ ] [Мигунов Н.А.](https://github.com/creazero/creazero.github.io)
-- [ ] [Овчинников К.Д.](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
+- [x] [Овчинников К.Д.](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
 - [ ] [Сахабетдинов М.Х.](https://github.com/MartyStev/SakhabetdinovMarat.github.io)
 - [x] [Шульга Н.Ю.](https://github.com/NikolaiShu/ShulgaNikolay.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 
