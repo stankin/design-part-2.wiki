@@ -16,7 +16,7 @@
 - [ ] [Филиппов Юрий](https://github.com/monpase007/laba.github.io)
 
 Б
-- [ ] [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io)
+- [ ] [Кривопалова Майя](https://github.com/mayakriv/mayakriv.github.io/wiki/Курсовой-проект-2021)
 - [ ] [Логачева Анна](https://github.com/Logacheva-Anna/LogachevaAnna.github.io)
 - [x] [Сичинава Марк](https://github.com/igads3d/digizon.github.io)
 - [x] [Смирнов Глеб](https://github.com/Notespeak/projectmanagement)
