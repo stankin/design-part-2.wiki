@@ -7,7 +7,7 @@
 - [x] [Клычков И.А.](https://github.com/WonderTruffle/Klychkov.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 - [x] [Кузьмина В.А.](https://github.com/kereunk/KuzminaValeriya.github.io/wiki/%D0%BA%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F)
 - [ ] [Куличкина Ю.О.](https://github.com/kulichkinayuliya/kulichkinayuliya.github.io)
-- [ ] [Максимова О.В.](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
+- [ ] [Максимова О.В.](https://github.com/petiteprincesse/MaksimovaOlga.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 - [ ] [Мельникова В.В.](https://github.com/MelnikovaVV/vladavlada.github.io)
 - [ ] [Мигунов Н.А.](https://github.com/creazero/creazero.github.io)
 - [x] [Овчинников К.Д.](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
