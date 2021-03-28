@@ -2,7 +2,7 @@
 
 Сюда нужно вписать адреса личных страниц с отчетами о лабораторных.
 
-- [ ] [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)
+- [x] [Абакумова Александра](https://github.com/Kikucha/Kikucha.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)
 - [ ] [Айтжанов Алишер](https://github.com/AAAlisher/2xApple.github.io)
 - [ ] [Гордиенко Анна](https://github.com/Beautiful-Bird/Beautiful-Bird.github.io)
 - [ ] [Горланова Анна](https://github.com/GorlanovaAV/gorlanovaAV.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F)
