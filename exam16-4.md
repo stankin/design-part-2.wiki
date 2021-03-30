@@ -80,3 +80,4 @@ ETL-процесс представляет собой перемещение и
 -------------
 
 [ETL](https://ru.wikipedia.org/wiki/ETL)
+[Введение в ETL](http://bourabai.ru/tpoi/olap01-9.htm)
