@@ -13,7 +13,7 @@
 * [ ] [📝 Понятия нормализации и дедупликации.](https://github.com/stankin/design-part-2/wiki/exam16-3 
 "???")
 * [ ] [📝 Технологии извлечения, преобразования, загрузки (ETL).](https://github.com/stankin/design-part-2/wiki/exam16-4 
-"???")
+"Шерматова")
 * [ ] [📝 Понятие и технологии обработки больших данных..](https://github.com/stankin/design-part-2/wiki/exam16-5 
 "???")
 
