@@ -16,4 +16,4 @@
 - трансформация данных – преобразование форматов и кодировки, агрегация и очистка;
 - загрузка данных — запись преобразованных данных, включая информацию о структуре их представления (метаданные) в необходимую систему хранения (КХД) или витрину данных.
 
-![](https://github.com/MilenaShermatova/MilenaShermatova.github.io/blob/master/kurs/etl.png)
+![рис. 1](https://github.com/MilenaShermatova/MilenaShermatova.github.io/blob/master/kurs/etl.png)
