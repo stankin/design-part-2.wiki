@@ -49,3 +49,5 @@ MVC для веб: проще некуда // Habr URL: https://habr.com/ru/post
 Что такое MVC: рассказываем простыми словами // Хекслет URL: https://ru.hexlet.io/blog/posts/chto-takoe-mvc-rasskazyvaem-prostymi-slovami 
 
 Что такое MVC: базовые концепции и пример приложения // Skillbox URL: https://skillbox.ru/media/code/chto_takoe_mvc_bazovye_kontseptsii_i_primer_prilozheniya/
+
+### Проверила: Шерматова М.Т. ИДБ-17-05
