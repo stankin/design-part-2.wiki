@@ -82,3 +82,7 @@ ETL-процесс представляет собой перемещение и
 [ETL](https://ru.wikipedia.org/wiki/ETL)
 
 [Введение в ETL](http://bourabai.ru/tpoi/olap01-9.htm)
+
+[Основные функции ETL-систем](https://habr.com/ru/post/248231/)
+
+[Реализация подсистемы ETL](https://www.prj-exp.ru/dwh/structure_of_etl_process.php)
