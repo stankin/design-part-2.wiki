@@ -379,7 +379,7 @@
 
 <details><summary><b>Курсовой проект</b></summary>
 
-Основная задача [курсового проекта](https://github.com/stankin/design-part-2/wiki/cp-template) - демонстрация навыков [интерпретации](https://github.com/stankin/design-part-2/wiki/interpret_model) построенных в ходе лабораторных работ моделей, включая следующие основные шаги [✋]():
+Основная задача [курсового проекта](https://github.com/stankin/design-part-2/wiki/cp-template) - демонстрация навыков [интерпретации](https://github.com/stankin/design-part-2/wiki/interpret_model) построенных в ходе лабораторных работ моделей, включая следующие основные шаги [✋](https://github.com/stankin/design-part-2/wiki/cp-guide):
 
 * **Определение числовых показателей для поставленной цели моделирования (п.10.1)**
 * **Определение числовых показателей и расчет экономического эффекта от проекта автоматизации (п.10.2)**
