@@ -26,7 +26,7 @@
   - **определение числа и сложности функциональных точек для данных**
 > _При соблюдении [правил](https://github.com/stankin/design-part-1/wiki/lab2_task) и формальностей рекомендуемого [перехода](https://github.com/stankin/design-part-2/wiki/LR-2) от IDEF0 к DFD достаточно просто пересчитать количество хранилищ (таблиц, файлов, коллекций...) и прибавить к нему количество потоков данных (сообщений, запросов...) на диаграммах DFD. В более сложных ситуациях требуется приблизительная оценка количества различных структур данных для каждого из автоматизируемых процессов на диаграммах IDEF0._
   - **расчет сложности разработки методом [FPA/IFPUG](http://citforum.ru/SE/project/arkhipenkov_lectures/12.shtml)**
-> _Может быть выполнен с использованием [копии](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit#gid=742930236) гугл-таблицы или с помощью специального [калькулятора](https://github.com/AirNus/AirNus.github.io/wiki/Business-game-%E2%80%93-%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F)._
+> _Может быть выполнен с использованием [копии](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit#gid=742930236) гугл-таблицы или с помощью специального [калькулятора](https://stankin.github.io/oop-app/milenchiki/index.html)._
 
 > _Результатом расчета является оценка объема разработки в строках исходного кода (SLOC) или тысячах строк кода (KLOC). Для упрощения расчетов в гугл таблице использованы параметры, примерно соответствующие веб-разработке (html, css, js)._
   - **расчет трудозатрат на разработку "с нуля" методом [COCOMO II](http://citforum.ru/SE/project/arkhipenkov_lectures/13.shtml)**
