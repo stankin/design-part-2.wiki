@@ -2,7 +2,7 @@
 
 ***
 
-## Выполнила: Максимова Ольга
+## Выполнила: [Максимова Ольга](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
 ## Проверил:  
 ## Группа ИДБ-17-06
 
