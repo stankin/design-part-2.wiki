@@ -16,8 +16,8 @@
 "???")
 * [ ] [📝 Системы классификации и кодирования.](https://github.com/stankin/design-part-2/wiki/exam15-5 
 "???")
-* [ ] [📝 Понятия таксона и таксономии.](https://github.com/IrinaKaykova/kaikovaaIV.github.io/wiki/exam15-6
-"???")
+* [x] [📝 Понятия таксона и таксономии.](https://github.com/stankin/design-part-2/wiki/exam15-6
+"Кайкова")
 
 **ДОПОЛНИТЕЛЬНО**
 * [📃 Интероперабельность, полисемия и контекст](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L1_06_20201022.pdf#page=3 "Лекция 6, осень")
