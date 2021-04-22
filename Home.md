@@ -239,7 +239,7 @@
      * Системы классификации и кодирования.
 **(?)**
      * Понятия таксона и таксономии.
-**([Кайкова](https://github.com/IrinaKaykova/kaikovaaIV.github.io/wiki/exam15-6))**
+**([Кайкова](https://github.com/stankin/design-part-2/wiki/exam15-6))**
 
    * **[Лекция 16](https://github.com/stankin/design-part-2/wiki/lecture16). Технологии хранилищ данных.**
      * Понятие и модели хранилищ данных (DWH).
