@@ -197,7 +197,7 @@
 **(?)**
      * Проектирование размещения программных и информационных средств с использованием диаграмм развертывания (UML Deployment Diagram).
 [👣](https://github.com/stankin/design-2019/wiki/exam_22)
-**(?)**
+**([Мигунов](https://github.com/stankin/design-part-2/wiki/exam12-7))**
 
 * **Лекции 13-14. Проектирование по шаблонам (паттернам).[👣](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2019-1/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%2013-14%2020.03.2019%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%20%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%B0%D0%BC%20(%D0%BF%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D0%BC).pdf)**
    * **[Лекция 13](https://github.com/stankin/design-part-2/wiki/lecture13). Шаблоны проектирования систем.**
