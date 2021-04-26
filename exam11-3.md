@@ -1,5 +1,5 @@
-# [Лекция 11. Базы данных](https://github.com/stankin/design-part-2/wiki/lecture11)
-## Тема реферата Категории информации в автоматизированных системах
+# [Лекция 11. Базы данных.](https://github.com/stankin/design-part-2/wiki/lecture11)
+## Тема реферата: Категории информации в автоматизированных системах. 
 
 ## Разработал: [Волков Алексей](https://github.com/alexvolk228/VolkovAlexey.github.io) ИДБ-17-06
 ## Проверил: [Николай Шульга](https://github.com/NikolaiShu/ShulgaNikolay.github.io) ИДБ-17-06
