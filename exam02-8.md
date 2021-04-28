@@ -104,3 +104,9 @@
 * [Общепринятая типология](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
 
 * [Назначение систем MDM](https://lmsoft.ru/products/produkty-mdm/)
+
+* [Назначение систем PDM](https://ru.wikipedia.org/wiki/PDM-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
+
+**Выполнил:** [Федотов Николай](https://github.com/FedNickS/fedotov.github.io) ИДБ-17-07
+
+**Проверил:** [Жидилев Илья](https://github.com/zomb009/Jidelev.github.io) ИДБ-17-07
