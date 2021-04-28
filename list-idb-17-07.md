@@ -22,6 +22,6 @@
 - [x] [Смирнов Глеб](https://github.com/Notespeak/projectmanagement)
 - [x] [Сурков Кирилл](https://github.com/Spammen/Laba)
 - [ ] [Сыпачев Андрей](https://github.com/KomaR1/Stonks) 
-- [ ] [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
+- [ ] [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)
 - [ ] [Шаров Михаил](https://github.com/NAME/NAME.github.io)
 - [ ] [Шаховцев Даниил](https://github.com/ayyansea/ayyansea.github.io)
