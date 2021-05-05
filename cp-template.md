@@ -169,7 +169,7 @@
 
 **10.4 Определение числовых показателей и расчет затрат на реализацию проекта автоматизации:**
 
-**10.5 Сравнение план-факт: [💻](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit#gid=1983994942)**
+**10.5 План-факт сравнение для затрат на реализацию: [💻](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit#gid=1983994942)**
 
 **ВЫВОДЫ**
 
