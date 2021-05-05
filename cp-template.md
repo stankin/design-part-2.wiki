@@ -163,13 +163,13 @@
 
 **10.1 Определение числовых показателей для поставленной цели моделирования:**
 
-**10.2 Определение числовых показателей для цели потенциального проекта автоматизации: [✋](https://github.com/stankin/design-part-2/wiki/interpret_process):**
+**10.2 Определение числовых показателей для цели потенциального проекта автоматизации: [✋](https://github.com/stankin/design-part-2/wiki/interpret_process)**
 
 **10.3 Расчет потенциального эффекта от автоматизации:**
 
 **10.4 Определение числовых показателей и расчет затрат на реализацию проекта автоматизации:**
 
-**10.5 Сравнение план-факт [💻](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit#gid=1983994942)
+**10.5 Сравнение план-факт: [💻](https://docs.google.com/spreadsheets/d/11KghKnPycU-EtbHJ3dKK5FQjPntsd9ZQ9LVSzg9Ou5E/edit#gid=1983994942)**
 
 **ВЫВОДЫ**
 
