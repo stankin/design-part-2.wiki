@@ -12,8 +12,8 @@
 "???")
 * [ ] [📝 Классификация информации, участвующей в деятельности.](https://github.com/stankin/design-part-2/wiki/exam08-3
 "???")
-* [ ] [📝 Основные виды функций.](https://github.com/stankin/design-part-2/wiki/exam08-4 
-"???")
+* [x] [📝 Основные виды функций.](https://github.com/stankin/design-part-2/wiki/exam08-4 
+"Шульга Николай")
 * [ ] [📝 Управление деятельностью, процессом, операцией.](https://github.com/stankin/design-part-2/wiki/exam08-5 
 "???")
 
