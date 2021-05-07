@@ -6,8 +6,8 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture16 "Предыдущая лекция (16)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture18 "Следующая лекция (18)") 
 
-* [ ] [📝 Понятия высокой доступности и высоконагруженного приложения.](https://github.com/stankin/design-part-2/wiki/exam17-1 
-"???")
+* [x] [📝 Понятия высокой доступности и высоконагруженного приложения.](https://github.com/stankin/design-part-2/wiki/exam17-1 
+"Кадосин Антон")
 * [ ] [📝 Архитектурные паттерны высоконагруженных систем.](https://github.com/stankin/design-part-2/wiki/exam17-2 
 "???")
 * [ ] [📝 Понятия системы реального времени и интеллектуального агента.](https://github.com/stankin/design-part-2/wiki/exam17-3 
