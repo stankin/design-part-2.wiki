@@ -1,7 +1,7 @@
 # Управление инцидентами
 
 ## Разработал: [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io) ИДБ-17-07
-## Проверил: []() 
+## Проверила: [Вебер](https://github.com/viveber/VeberVA) 
 
 
 ## Определния
