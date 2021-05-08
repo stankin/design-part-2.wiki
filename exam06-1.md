@@ -69,4 +69,4 @@
 * [Принципы программной инженерии](https://computer-museum.ru/books/lavrischeva_3_basics.pdf)
 
 ### Подготовила: [Вебер Виктория](https://github.com/viveber/VeberVA)
-### Проверил (а): []()
+### Проверил (а): [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
