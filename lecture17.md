@@ -12,10 +12,12 @@
 "???")
 * [ ] [📝 Понятия системы реального времени и интеллектуального агента.](https://github.com/stankin/design-part-2/wiki/exam17-3 
 "???")
-* [ ] [📝 Понятия интернета вещей, индустриального интернета вещей, технологического уклада и Индустрии 4.0.](https://github.com/stankin/design-part-2/wiki/exam17-4 
-"???")
-* [ ] [📝 Понятия цифрового производства и робототехники.](https://github.com/stankin/design-part-2/wiki/exam17-5 
-"???")
+* [x] [📝 Понятия интернета вещей, индустриального интернета вещей, технологического уклада и Индустрии 4.0.](https://github.com/stankin/design-part-2/wiki/exam17-4 
+"Горланова")
+* [x] [📝 Понятия цифрового производства и робототехники.](https://github.com/stankin/design-part-2/wiki/exam17-5 
+"Сурков")
+* [x] [📝 Перспективные сквозные цифровые технологии.](https://github.com/stankin/design-part-2/wiki/exam17-6 
+"Сомова")
 
 **ДОПОЛНИТЕЛЬНО**
 * [📃 Роботизация процессов (Robotic process automation,RPA)](https://en.wikipedia.org/wiki/Robotic_process_automation "Статья в Википедии")
