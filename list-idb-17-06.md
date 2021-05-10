@@ -23,5 +23,5 @@
 - [ ] [Никитин Г.А.](https://github.com/vivatgeorge/nikitin)
 - [x] [Остапюк В.А.](https://github.com/PQlavka/victor.github.io/blob/main/coure_project/)
 - [ ] [Петров Н.О.](https://github.com/NAME/NAME.github.io)
-- [ ] [Силавский Б.В.](https://github.com/BorisSilav/proektirovanie)
+- [ ] [Силавский Б.В.](https://github.com/BorisSilav/proektirovanie/wiki/Курсовой-проект)
 - [x] [Сомова Е.В.](https://github.com/liza-somova/project_somova/wiki/Курсовой-проект)
