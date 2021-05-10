@@ -72,3 +72,4 @@
 2. Что такое индустриальный интернет? (https://www.company.rt.ru/projects/digital_economy_rf/IIoT/IIoT.php)
 3. Технологический уклад. (https://u.wikipedia.org/wiki/Технологический_уклад)
 4. Индустрия 4.0. (https://www.gazeta.ru/prcom/2017/06/02/10704923.shtml#page3)
+5. Что такое интернет вещей? (https://www.tadviser.ru/index.php/Статья:Что_такое_интернет_вещей_(Internet_of_Things,_IoT))
