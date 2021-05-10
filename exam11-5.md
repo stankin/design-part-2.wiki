@@ -1,4 +1,5 @@
-# Системы управления базами данных (СУБД, DBMS)
+##  Системы управления базами данных (СУБД, DBMS)
+### **Реферат к лекции 11 (27). [Базы данных](https://github.com/stankin/design-part-2/wiki/lecture11).**
 #### Выполнил: [Логачева Анна Олеговна](https://github.com/Logacheva-Anna/LogachevaAnna.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 #### Проверил: [Кайкова Ирина Викторовна](https://github.com/IrinaKaykova/kaikovaaIV.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
 #### Группа: ИДБ 17-07
