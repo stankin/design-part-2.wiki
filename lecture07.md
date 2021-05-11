@@ -9,7 +9,7 @@
 * [ ] [📝 Понятия черного и белого ящика в моделировании.](https://github.com/stankin/design-part-2/wiki/exam07-1 
 "???")
 * [x] [📝 Основные элементы графического языка IDEF0.](https://github.com/stankin/design-part-2/wiki/exam07-2 
-"Поздеев")
+"")
 * [ ] [📝 Декомпозиция и обобщение блоков и потоков.](https://github.com/stankin/design-part-2/wiki/exam07-3 
 "???")
 * [ ] [📝 Отношения между блоками одной диаграммы.](https://github.com/stankin/design-part-2/wiki/exam07-4 
