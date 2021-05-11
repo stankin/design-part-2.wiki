@@ -12,8 +12,8 @@
 "???")
 * [ ] [📝 Понятие, характеристики и способы измерения качества.](https://github.com/stankin/design-part-2/wiki/exam09-3 
 "???")
-* [ ] [📝 Основные виды нотаций DFD и их легенды.](https://github.com/stankin/design-part-2/wiki/exam09-4 
-"???")
+* [x] [📝 Основные виды нотаций DFD и их легенды.](https://github.com/stankin/design-part-2/wiki/exam09-4 
+"Поздеев")
 * [ ] [📝 Методология DFD в проектировании машинных и внемашинных информационных баз.](https://github.com/stankin/design-part-2/wiki/exam09-5 
 "???")
 
