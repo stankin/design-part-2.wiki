@@ -1,7 +1,5 @@
 ## Инструменты и терминология бережливого производства.
 
-***
-
 ### Реферат к лекции 2 (2). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
 
 **Выполнила:** [Максимова Ольга](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
