@@ -26,3 +26,7 @@
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
+
+* [📃 Сравнение теории ограничений и бережливого производства](https://topsoft.by/amm/sravnenie-teorii-ogranichenij-i-berezhlivogo-proizvodstva/).
+* [📃 Теория ограничений и бережливое производство вместе](http://www.up-pro.ru/library/production_management/lean/vmeste_teorija_ograicheij_i_berezhlivoe_proizvodstvo.html).
+* [📃 Стандартизация Бережливого Производства в РФ](https://rusregister.ru/standards/gost-r-56404/#:~:text=%D0%93%D0%9E%D0%A1%D0%A2%20%D0%A0%2056404%2D2015%20%D0%91%D0%B5%D1%80%D0%B5%D0%B6%D0%BB%D0%B8%D0%B2%D0%BE%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE.&text=%D0%A1%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%20%D0%BD%D0%B0%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B5%20%D0%BD%D0%B0%D0%BA%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE,%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%20%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BB%D0%B8%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0.)
