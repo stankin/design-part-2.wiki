@@ -1,6 +1,6 @@
 ## Общепринятая типология информационных систем. Назначение систем классов MRP и ERP. 
 
-### Реферат к лекции 2 (3). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
+### Реферат к лекции 2 (18). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
 
 **Выполнил:** [Медведев Илья](https://github.com/IlyaMedvedew/Medvedew.github.io)
  
