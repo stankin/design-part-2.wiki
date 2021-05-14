@@ -8,7 +8,7 @@
 
 * [ ] [📝 Иерархическая структура работ и сетевое планирование.](https://github.com/stankin/design-part-2/wiki/exam04-1 
 "???")
-* [ ] [📝 Метод оценки и анализа проектов (PERT) и его математические основы.](https://github.com/stankin/design-part-2/wiki/exam04-2 
+* [x] [📝 Метод оценки и анализа проектов (PERT) и его математические основы.](https://github.com/stankin/design-part-2/wiki/exam04-2 
 "???")
 * [ ] [📝 Понятие критического пути и алгоритмы его расчета.](https://github.com/stankin/design-part-2/wiki/exam04-3 
 "???")
