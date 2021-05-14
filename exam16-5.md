@@ -66,8 +66,8 @@
 
 
 ### Источники
-https://habr.com/ru/company/dca/blog/267361/<br>
-https://ru.wikipedia.org/wiki/Большие_данные<br>
-https://www.uplab.ru/blog/big-data-technologies/<br>
-https://www.cleverence.ru/articles/auto-busines/big-data-chto-eto-takoe-prostymi-slovami-kharakteristiki-tekhnologii-bolshikh-dannykh-i-metody-ikh-o/
+* https://habr.com/ru/company/dca/blog/267361/
+* https://ru.wikipedia.org/wiki/Большие_данные/
+* https://www.uplab.ru/blog/big-data-technologies/
+* https://www.cleverence.ru/articles/auto-busines/big-data-chto-eto-takoe-prostymi-slovami-kharakteristiki-tekhnologii-bolshikh-dannykh-i-metody-ikh-o/
 ###
