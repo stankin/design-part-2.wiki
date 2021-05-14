@@ -75,5 +75,6 @@
 
 ### Источники:
 
-Развитие цифровых сквозных технологий [http://datascientist.one/skvoznye-texnologii-digital-economy/]
-Сквозные технологии цифровой экономики [https://cdto.wiki/Развитие_цифровых_сквозных_технологий]
+- Развитие цифровых сквозных технологий [http://datascientist.one/skvoznye-texnologii-digital-economy/]
+
+- Сквозные технологии цифровой экономики [https://cdto.wiki/Развитие_цифровых_сквозных_технологий]
