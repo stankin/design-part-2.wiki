@@ -51,6 +51,6 @@
 ![дубли](https://www.datareon.ru/img/posle%20privedeniya%20zapisey%20nomenklatury%20k%20edinomu%20shablonu%20udayetsya%20vyyavit%20dubli.png)
 
 ### Источники
-1. [Нормализация баз данных простыми словами](https://info-comp.ru/database-normalization)
-2. [Понятие нормализации отношений. Нормальные формы](https://studme.org/282691/menedzhment/ponyatie_normalizatsii_otnosheniy_normalnye_formy)
-3. [Дедупликация данных](https://www.backupsolution.ru/deduplication/)
+1. [Нормализация нормативно-​справочной информации](http://www.sdi-solution.ru/index.php/support/support-2)
+2. [Нормализация нормативно-справочной информации](https://www.datareon.ru/uslugi-integracii-informacionnyh-sistem/normalizatsiya-nsi/)
+3. [Дедупликация Вики](https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B4%D1%83%D0%BF%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F)
