@@ -1,4 +1,4 @@
-# # [Лекция 16. Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16)
+# [Лекция 16. Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16)
 # Тема реферата: Понятие и технологии обработки больших данных
 
 *** 
