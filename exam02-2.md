@@ -4,7 +4,7 @@
 
 **Выполнила:** [Максимова Ольга](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
  
-**Проверил:**
+**Проверил:** [Овчинников Кирилл](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
 
 ***
 
