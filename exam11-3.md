@@ -1,8 +1,8 @@
-# [Лекция 11. Базы данных.](https://github.com/stankin/design-part-2/wiki/lecture11)
-## Тема реферата: Категории информации в автоматизированных системах. 
+# Категории информации в автоматизированных системах.
+### Реферат к лекции 11 (27): [Базы данных.](https://github.com/stankin/design-part-2/wiki/lecture11)
 
-## Разработал: [Волков Алексей](https://github.com/alexvolk228/VolkovAlexey.github.io) ИДБ-17-06
-## Проверил: [Николай Шульга](https://github.com/NikolaiShu/ShulgaNikolay.github.io) ИДБ-17-06
+### Выполнил: [Волков Алексей](https://github.com/alexvolk228/VolkovAlexey.github.io) ИДБ-17-06
+### Проверил: [Николай Шульга](https://github.com/NikolaiShu/ShulgaNikolay.github.io) ИДБ-17-06
 
 ### Определения информации и автоматизированных систем
 
