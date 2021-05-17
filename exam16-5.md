@@ -1,11 +1,11 @@
-# [Лекция 16. Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16)
-# Тема реферата: Понятие и технологии обработки больших данных
+## Понятие и технологии обработки больших данных.
+### Реферат к лекции 16. [Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16)
 
-*** 
+**Выполнил:** Выполнил: [Журавлев Дмитрий](https://github.com/ZhuravlevD/projectIS) ИДБ-17-06
 
-## Выполнил: [Журавлев Дмитрий](https://github.com/ZhuravlevD/projectIS)
-## Проверил: [Молдобаев Исламбек](https://github.com/imoldobaew/imoldobaew.github.io)
-## Группа [ИДБ-17-06](https://github.com/stankin/design-part-2/wiki/list-idb-17-06)
+**Проверил** [Молдобаев Исламбек](https://github.com/imoldobaew/imoldobaew.github.io) ИДБ-17-06
+
+# Понятие и технологии обработки больших данных.
 
 ***
 
