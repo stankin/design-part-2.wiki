@@ -2,9 +2,9 @@
 
 ### Реферат к лекции 2 (18). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
 
-### Выполнил: [Овчинников Кирилл](https://github.com/Kiruhas/KirillOvchinnikov.github.io) ИДБ-17-06
+### Выполнил: [Овчинников Кирилл](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
 
-### Проверил: [X X]() ИДБ-17-0X
+### Проверил: [X X]()
 
 # Назначение систем класса WMS
 
