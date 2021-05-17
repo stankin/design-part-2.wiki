@@ -188,7 +188,7 @@
 **(?)**
      * Проектирование структур хранения данных с использованием диаграмм классов (UML Class Diagram).
 [👣](https://github.com/stankin/design-2019/wiki/exam_09)
-**(Бороздин[https://github.com/stankin/design-part-2/wiki/exam12-4])**
+**([Бороздин](https://github.com/stankin/design-part-2/wiki/exam12-4))**
      * Проектирование сложных взаимосвязей данных с использованием диаграмм объектов (UML Object Diagram).
 [👣](https://github.com/stankin/design-2019/wiki/exam_21)
 **(?)**
