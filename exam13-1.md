@@ -52,4 +52,7 @@ BPMN-схема — отличный способ представить биз�
 5. Стоит отметить, что могут использоваться различные подходы к структурированию информации и созданию моделей процессов, которые специализируются на создании продукта, и процессов, которые реализуют предоставление услуги.
 
 ### Ссылки
-* https://cdn-cashy-static-assets.lucidchart.com
+* [Проектирование по шаблонам (паттернам). Лекция 13: Шаблоны проектирования систем](https://okoff.github.io/oop/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/2020-1/L2_13_20210405.pdf)
+* [Business process mapping tool](https://www.lucidchart.com/pages/examples/business-process-mapping-software)
+* [KPMS. Моделирование бизнес процессов](https://www.kpms.ru/Automatization/BPM.htm)
+* [Моделирование процессов «как есть»](https://studme.org/351837/menedzhment/modelirovanie_protsessov_est)
