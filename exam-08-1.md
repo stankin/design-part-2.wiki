@@ -1,5 +1,5 @@
 ## Понятия деятельности, управления, механизма.
-### Реферат к лекции 8. [Структурно-функциональные модели (IDEF0)](https://github.com/stankin/design-part-2/wiki/lecture08)
+### Реферат к лекции 8. [Методика разработки функциональных моделей в нотации IDEF0](https://github.com/stankin/design-part-2/wiki/lecture08)
 
 **Выполнил:** [Молдобаев Исламбек](https://github.com/imoldobaew/imoldobaew.github.io) ИДБ-17-06
 
