@@ -113,6 +113,3 @@
 
 * [Назначение систем PDM](https://ru.wikipedia.org/wiki/PDM-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
 
-**Выполнил:** [Федотов Николай](https://github.com/FedNickS/fedotov.github.io) ИДБ-17-07
-
-**Проверил:** [Жидилев Илья](https://github.com/zomb009/Jidelev.github.io) ИДБ-17-07
