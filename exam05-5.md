@@ -1,6 +1,6 @@
 # Управление инцидентами
 
-##Реферат к [лекции 5](https://github.com/stankin/design-part-2/wiki/lecture05)
+## Реферат к [лекции 5](https://github.com/stankin/design-part-2/wiki/lecture05)
 
 ## Разработал: [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io) ИДБ-17-07
 ## Проверила: [Вебер](https://github.com/viveber/VeberVA) 
