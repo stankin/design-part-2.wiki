@@ -4,5 +4,5 @@
 
 **Выполнил:** [Михеева Юлия](https://github.com/juliamikheeva/Mikheeva.github.io)
  
-**Проверил:** [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io)
+**Проверил:** [Николаев Александр](https://github.com/stankin/design-part-2/wiki/exam11-2)
 
