@@ -6,10 +6,10 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture06 "Предыдущая лекция (6)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture08 "Следующая лекция (8)") 
 
-* [ ] [📝 Понятия черного и белого ящика в моделировании.](https://github.com/stankin/design-part-2/wiki/exam07-1 
-"???")
+* [x] [📝 Понятия черного и белого ящика в моделировании.](https://github.com/stankin/design-part-2/wiki/exam07-1 
+"Шаховцев")
 * [x] [📝 Основные элементы графического языка IDEF0.](https://github.com/stankin/design-part-2/wiki/exam07-2 
-"")
+"Кривопалова")
 * [ ] [📝 Декомпозиция и обобщение блоков и потоков.](https://github.com/stankin/design-part-2/wiki/exam07-3 
 "???")
 * [ ] [📝 Отношения между блоками одной диаграммы.](https://github.com/stankin/design-part-2/wiki/exam07-4 
