@@ -84,3 +84,5 @@
 [Методы классификации](http://villian2008.narod.ru/5.htm)
 
 [Технологии нормативно-справочной информации](https://okoff.github.io/oop/Лекции/2020-1/L2_15_20210412.pdf)
+
+[Сущность и виды](https://studme.org/211165/matematika_himiya_fizik/suschnost_vidy_klassifikatsiy)
