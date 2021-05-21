@@ -12,8 +12,8 @@
 "???")
 * [ ] [📝 Понятия классификации, классифицируемого множества и классификационного признака.](https://github.com/stankin/design-part-2/wiki/exam15-3 
 "???")
-* [ ] [📝 Иерархическая и фасетная классификация.](https://github.com/stankin/design-part-2/wiki/exam15-4 
-"???")
+* [х] [📝 Иерархическая и фасетная классификация.](https://github.com/stankin/design-part-2/wiki/exam15-4 
+"Меллер")
 * [ ] [📝 Системы классификации и кодирования.](https://github.com/stankin/design-part-2/wiki/exam15-5 
 "???")
 * [x] [📝 Понятия таксона и таксономии.](https://github.com/stankin/design-part-2/wiki/exam15-6
