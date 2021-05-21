@@ -53,7 +53,8 @@
 
 ***
 
-<b> <h3 align="center">Технологический уклад</h3> </b>   
+<b> <h3 align="center">Технологический уклад</h3> </b>  
+ 
 **Технологический уклад** — это несколько взаимосвязанных и последовательно сменяющих друг друга поколений техники, эволюционно реализующих общий технологический принцип. 
 
 <p align="center"> <img width="700" src="https://github.com/GorlanovaAV/gorlanovaAV.github.io/blob/master/IoT/2.jpeg?raw=true"> </p>
