@@ -48,9 +48,15 @@ Data Control Language (DCL) – группа операторов определ
 ![Пример](https://github.com/Kikucha/Kikucha.github.io/blob/master/IMAGE/%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0.png?raw=true)           
 Рисунок 1. Пример выполнения различных операций
 
+### 📝 CRUD
+
+CRUD — акроним, обозначающий четыре базовые функции, используемые при работе с базами данных: создание (CREATE), чтение (READ), модификация (UPDATE), удаление (DELETE). Введён Джеймсом Мартином в 1983 году как стандартная классификация функций по манипуляции данными.
+
+В SQL этим функциям, операциям соответствуют операторы Insert, Select, Update и Delete.
 
 Список литературы: 
 * [Что такое DDL, DML, DCL и TCL](https://info-comp.ru/what-is-ddl-dml-dcl-tcl)
 * [DCL – Data Control Language. Операторы определения доступа к данным языка T-SQL](https://info-comp.ru/data-control-language-in-t-sql)
 * [Википедия: SQL и T-SQL](https://ru.wikipedia.org/wiki/SQL)
+* [Википедия: CRUD](https://ru.wikipedia.org/wiki/CRUD)
 
