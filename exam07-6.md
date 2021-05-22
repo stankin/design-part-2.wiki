@@ -22,4 +22,9 @@
 
 - вызов – стрелка указывает, что некоторая часть функции выполняется за пределами рассматриваемого блока. Стрелки выхода рисуются исходящими из нижней грани функции.
 
+
  
+Список литературы: 
+* [МЕТОДОЛОГИЯ IDEF0](https://sites.google.com/site/anisimovkhv/learning/pris/lecture/tema6/tema6_2)
+* [DCL – Data Control Language. Операторы определения доступа к данным языка T-SQL](https://info-comp.ru/data-control-language-in-t-sql)
+* [Википедия: SQL и T-SQL](https://ru.wikipedia.org/wiki/SQL)
