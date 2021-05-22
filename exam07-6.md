@@ -6,3 +6,7 @@
 **Проверил:**
 
 ***
+На рис.1 показаны основные элементы графической нотации IDEF0:
+
+![Пример](https://github.com/Beautiful-Bird/Beautiful-Bird.github.io/blob/master/Pictures/image.png)           
+Рис.1. Основные элементы
