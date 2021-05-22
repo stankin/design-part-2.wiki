@@ -38,3 +38,8 @@
 6) Смешанная топология (англ. Hybrid Topology)
 Самая популярная топология, которая объединила все топологии выше в себя. Представляет собой древовидную структуру, которая объединяет все топологии. Одна из самых отказоустойчивых топологий, так как если у двух площадок произойдет обрыв, то парализована будет связь только между ними, а все остальные объединенные площадки будут работать безотказно. На сегодняшний день, данная топология используется во всех средних и крупных компаниях.
 ![6](https://heritage-offshore.com/images/network-topology-6-network-topologies-explained-compared-8.jpg)
+
+### Использованные источники:
+https://heritage-offshore.com/net-admin/topologija-seti-6-setevyh-topologij-objasnennyh-i/
+https://habr.com/ru/post/307252/
+http://blogsisadmina.ru/seti/topologii-setej.html
