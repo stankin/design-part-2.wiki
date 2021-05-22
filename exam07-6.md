@@ -50,3 +50,5 @@
  
 Список литературы: 
 * [МЕТОДОЛОГИЯ IDEF0](https://sites.google.com/site/anisimovkhv/learning/pris/lecture/tema6/tema6_2)
+* [Правила построения диаграмм](http://www.kgau.ru/istiki/umk/mbp/ch08s08.html)
+* [Правила построения диаграмм IDEF0](https://websofter.ru/pravila-postroeniya-diagram-idef0/)
