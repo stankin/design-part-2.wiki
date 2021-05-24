@@ -14,7 +14,7 @@
 "???")
 * [x] [📝 Отношения между блоками одной диаграммы.](https://github.com/stankin/design-part-2/wiki/exam07-4 
 "Торхова")
-* [ ] [📝 Отношения между блоками различных диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-5 
+* [x] [📝 Отношения между блоками различных диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-5 
 "Микешин")
 * [ ] [📝 Формальные правила построения и оформления диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-6
 "???")
