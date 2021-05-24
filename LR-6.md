@@ -23,11 +23,7 @@
 
 ### 5. Предусловия (pre-conditions)
 
-* размечена [личная страница и освоены основные средства веб-программирования (HTML, CSS, JS, AJAX, JQUERY, JSON)](https://github.com/stankin/design-2018/wiki/lab-2)
-
-* выбран [эпик](https://medium.com/product-design/%D1%82%D0%B5%D0%BC%D0%B0-%D1%8D%D0%BF%D0%B8%D0%BA%D0%B0-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B0-story-mapping-4e9dbb9b5050) из [имеющегося набора задач теоретической части](https://github.com/stankin/oop-2018/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B8-%D1%82%D0%B5%D0%BE%D1%80%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D0%B8), дипломного проекта или другой области интересов
-
-* выбрана и сформулирована [одна или несколько пользовательских историй (User Story)](https://github.com/stankin/design-2019/wiki/sem3) для реализации в виде SPA
+*Практическое применение теоретических знаний [лабораторной работы №3](https://github.com/stankin/design-part-1/wiki/lab3) осеннего семестра
 
 ### 6. Постусловия (post-conditions)
 
