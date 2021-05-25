@@ -24,7 +24,7 @@
 ### 5. Предусловия (pre-conditions)
 
 * Определен процесс для детализации в Use Case Ссылка на лабораторную работу и шаблон курсового проекта
-* Определены участники [курсовой работы}(https://github.com/stankin/design-part-2/wiki/LR-4)
+* Определены участники [курсовой работы](https://github.com/stankin/design-part-2/wiki/LR-4)
 * Определен сценарий [основного потока выполнения процесса](https://github.com/stankin/design-part-2/wiki/LR-4)
 
 Практическое применение теоретических знаний [лабораторной работы №3](https://github.com/stankin/design-part-1/wiki/lab3) осеннего семестра
