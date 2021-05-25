@@ -17,7 +17,7 @@
 
 ![p2](https://github.com/grimrade/mikeshin.github.io/blob/master/%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82/2..png)
 
-Диаграмма со связанными граничными стрелками:
+Пример диаграммы со связанными граничными стрелками:
 
 ![p22](https://github.com/grimrade/mikeshin.github.io/blob/master/%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82/%D0%93%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%B8.PNG)
  
@@ -45,7 +45,7 @@ ICOM-коды связывают граничные стрелки на доче
 
 ![p4](https://github.com/grimrade/mikeshin.github.io/blob/master/%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82/4.png)
 
-Пример диаграммы со стрелкой, помещенной в туннель на свободном конце:
+Пример диаграммы со стрелками, помещенными в туннель на свободном конце:
 
 ![p44](https://github.com/grimrade/mikeshin.github.io/blob/master/%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82/%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C.PNG)
 
