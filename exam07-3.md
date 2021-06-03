@@ -1,6 +1,6 @@
 ## Декомпозиция и обобщение блоков и потоков.
 
-### Реферат к лекции 7 "Структурно-функциональные модели (IDEF0)." [✋](https://github.com/stankin/design-part-2/wiki/lecture07)
+### Реферат к лекции 7 "Семантика и нотации IDEF0 (IDEF0)." [✋](https://github.com/stankin/design-part-2/wiki/lecture07)
 
 ***Выполнил:*** [Никитин Георгий](https://github.com/vivatgeorge)
 
