@@ -3,7 +3,7 @@
 ## Реферат к лекции 12 (2). [Объектно-ориентированный подход в проектировании баз данных](https://github.com/stankin/design-part-2/wiki/lecture12).
 
 ### Выполнил: [Петров Никита](https://github.com/Miglecov/petrov) [ИДБ-17-06](https://github.com/stankin/design-part-2/wiki/list-idb-17-06)
-### Проверил: [Никитин Георгий]https://github.com/vivatgeorge/nikitin [ИДБ-17-06](https://github.com/stankin/design-part-2/wiki/list-idb-17-06)
+### Проверил: [Никитин Георгий](https://github.com/vivatgeorge/nikitin) [ИДБ-17-06](https://github.com/stankin/design-part-2/wiki/list-idb-17-06)
 
 ## Определения и термины
 
