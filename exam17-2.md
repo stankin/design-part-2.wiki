@@ -115,3 +115,9 @@
 | Sharding | Разделение хранилища данных на несколько горизонтальных секций, которые называются шардами. |
 | Static Content Hosting | Разверните статический контент в облаке для доставки непосредственно клиенту. |
 | Throttling | Контроль потребления ресурсов, используемых экземпляром приложения, отдельным клиентом или всем сервисом. |
+
+## Список источников
+* https://docs.microsoft.com/ru-ru/azure/architecture/framework/#performance-efficiency
+* https://docs.microsoft.com/en-us/azure/architecture/framework/scalability/performance-efficiency-patterns
+* https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/microservices
+* https://habr.com/ru/company/alconost/blog/522662/
