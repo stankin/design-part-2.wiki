@@ -4,7 +4,7 @@
 
 ### Выполнил: [Петров Никита](https://github.com/Miglecov/petrov) [ИДБ-17-06](https://github.com/stankin/design-part-2/wiki/list-idb-17-06)
 ### Проверил: [Никитин Георгий](https://github.com/vivatgeorge/nikitin) [ИДБ-17-06](https://github.com/stankin/design-part-2/wiki/list-idb-17-06)
-
+### [Проверенный реферат](https://github.com/stankin/design-part-2/wiki/exam07-5)
 ## Определения и термины
 
 [База данных](https://github.com/stankin/design-part-2/wiki/exam11-2) - совокупность взаимосвязанных данных, организованных в соответствии со схемой базы данных таким образом, чтобы с ними мог работать пользователь.
