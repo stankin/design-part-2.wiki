@@ -52,7 +52,7 @@
 
 Okhttp имеет достаточно простые входы и выходы: приложение, обращаясь к модулю, направлят запрос и получает ответ, okhttp, в свою очередь, обращается к сторонней базе данных, получает ответ и формирует кэш.
 
-[p1!](https://github.com/Miglecov/petrov/blob/main/okhttp.png)
+![p1](https://github.com/Miglecov/petrov/blob/main/okhttp.png)
 
 
 
