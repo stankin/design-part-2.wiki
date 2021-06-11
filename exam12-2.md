@@ -72,3 +72,4 @@ Okhttp имеет достаточно простые входы и выходы
 
 5. [Документация Okhttp](https://square.github.io/okhttp/works_with_okhttp/)
 
+6. [Инкапсуляция данных](https://poznayka.org/s69233t1.html)
