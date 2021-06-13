@@ -70,4 +70,4 @@
 
 [Пример UML Sequence]
 
-![пример](blob:https://web.whatsapp.com/7f3a88a6-5e12-4ed5-a75a-08393cc2b617)
+![пример](https://sun9-15.userapi.com/impg/NhZCoSn572C6_Pn1Udz5YM_9wIDt0HFqe74cNg/pv_lgCtgVT8.jpg?size=973x688&quality=96&sign=6790ab9e151cea5a1f71513f7a1e84bb&type=album)
