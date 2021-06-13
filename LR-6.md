@@ -80,7 +80,7 @@
 
 ****deactivate**** - Дезактивирован 
 
-[!] Если диаграмма получается слишком громоздкой, используйте перенос строк - \n 
+:heavy_exclamation_mark: Если диаграмма получается слишком громоздкой, используйте перенос строк - \n 
 
 ![пример](https://sun9-15.userapi.com/impg/NhZCoSn572C6_Pn1Udz5YM_9wIDt0HFqe74cNg/pv_lgCtgVT8.jpg?size=973x688&quality=96&sign=6790ab9e151cea5a1f71513f7a1e84bb&type=album)
 
