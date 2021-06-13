@@ -8,7 +8,7 @@
 ***
 На рис.1 показаны основные элементы графической нотации IDEF0:
 
-![Пример](https://github.com/Beautiful-Bird/Beautiful-Bird.github.io/blob/master/Pictures/image.png)           
+![Пример](https://github.com/Beautiful-Bird/Beautiful-Bird.github.io/blob/master/Pictures/IDEF0_GrafNot.png)           
 
 Взаимодействие функций между собой и внешним миром описывается в виде стрелок. В IDEF0 различают 5 видов стрелок:
 
