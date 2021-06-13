@@ -68,4 +68,6 @@
 
 * Продолжительность прецедента: 4 ак.часа = 3 нормочаса
 
-[Пример UML Sequence](https://github.com/sashabulavin/laba6/wiki)
+[Пример UML Sequence]
+
+![пример](blob:https://web.whatsapp.com/7f3a88a6-5e12-4ed5-a75a-08393cc2b617)
