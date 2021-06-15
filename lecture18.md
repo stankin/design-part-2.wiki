@@ -6,7 +6,7 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture17 "Предыдущая лекция (17)") **СОДЕРЖАНИЕ (рефераты)**
 [⏹️](https://github.com/stankin/design-part-2/wiki/ "Курсовой проект и экзамен") 
 
-* [x ] [📝 Интеграция транзакционных (OLTP) и аналитических (OLAP) систем.](https://github.com/stankin/design-part-2/wiki/exam18-1 
+* [x] [📝 Интеграция транзакционных (OLTP) и аналитических (OLAP) систем.](https://github.com/stankin/design-part-2/wiki/exam18-1 
 "Сахабетдинов Марат")
 * [ ] [📝 Многомерное моделирование и модель "Свод данных" (Data Vault).](https://github.com/stankin/design-part-2/wiki/exam18-2 
 "???")
