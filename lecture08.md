@@ -6,8 +6,8 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture07 "Предыдущая лекция (6)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture09 "Следующая лекция (8)") 
 
-* [ ] [📝 Понятия деятельности, управления, механизма.](https://github.com/stankin/design-part-2/wiki/exam08-1 
-"???")
+* [x] [📝 Понятия деятельности, управления, механизма.](https://github.com/stankin/design-part-2/wiki/exam08-1 
+"Молдобаев Исламбек")
 * [ ] [📝 Понятия материального и информационного потоков.](https://github.com/stankin/design-part-2/wiki/exam08-2 
 "???")
 * [ ] [📝 Классификация информации, участвующей в деятельности.](https://github.com/stankin/design-part-2/wiki/exam08-3
