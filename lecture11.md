@@ -6,18 +6,18 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture10 "Предыдущая лекция (10)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture12 "Следующая лекция (12)") 
 
-* [ ] [📝 Понятия информационного обеспечения и информационной базы.](https://github.com/stankin/design-part-2/wiki/exam11-1 
-"???")
-* [ ] [📝 Понятия базы и структуры данных.](https://github.com/stankin/design-part-2/wiki/exam11-2 
-"???")
-* [ ] [📝 Категории информации в автоматизированных системах.](https://github.com/stankin/design-part-2/wiki/exam11-3 
-"???")
-* [ ] [📝 Понятие независимости программ от данных.](https://github.com/stankin/design-part-2/wiki/exam11-4 
-"???")
-* [ ] [📝 Системы управления базами данных (СУБД, DBMS).](https://github.com/stankin/design-part-2/wiki/exam11-5 
-"???")
-* [ ] [📝 Языки определения (DDL), управления (DCL) и манипулирования (DML) данными.](https://github.com/stankin/design-part-2/wiki/exam11-6 
-"???")
+* [x] [📝 Понятия информационного обеспечения и информационной базы.](https://github.com/stankin/design-part-2/wiki/exam11-1 
+"Борис Силавский")
+* [x] [📝 Понятия базы и структуры данных.](https://github.com/stankin/design-part-2/wiki/exam11-2 
+"Николаев Александр")
+* [x] [📝 Категории информации в автоматизированных системах.](https://github.com/stankin/design-part-2/wiki/exam11-3 
+"Волков Алексей ")
+* [x] [📝 Понятие независимости программ от данных.](https://github.com/stankin/design-part-2/wiki/exam11-4 
+"Коршунов С.А.")
+* [x] [📝 Системы управления базами данных (СУБД, DBMS).](https://github.com/stankin/design-part-2/wiki/exam11-5 
+"Логачева Анна")
+* [x] [📝 Языки определения (DDL), управления (DCL) и манипулирования (DML) данными.](https://github.com/stankin/design-part-2/wiki/exam11-6 
+"Абакумова А.В.")
 
 **ДОПОЛНИТЕЛЬНО**
 * [📑 Проектирование данных и взаимодействия.](https://github.com/stankin/design-part-1/wiki/lecture06 "Лекция 06")
