@@ -12,11 +12,12 @@
 "???")
 * [ ] [📝 Шаблоны цифровизации.](https://github.com/stankin/design-part-2/wiki/exam13-3 
 "???")
-* [x] [📝 Шаблоны фреймворков.](https://github.com/stankin/design-part-2/wiki/exam13-4)
+* [x] [📝 Шаблоны фреймворков.](https://github.com/stankin/design-part-2/wiki/exam13-4
+"Филиппов Юрий")
 * [ ] [📝 Функциональные и архитектурные шаблоны.](https://github.com/stankin/design-part-2/wiki/exam13-5 
 "???")
-* [ ] [📝 Топологические шаблоны.](https://github.com/stankin/design-part-2/wiki/exam13-6 
-"???")
+* [x] [📝 Топологические шаблоны.](https://github.com/stankin/design-part-2/wiki/exam13-6 
+"Муравкин Михаил")
 
 **ДОПОЛНИТЕЛЬНО**
 * [📑 Проектирование программного продукта.](https://github.com/stankin/design-part-1/wiki/lecture08 "Лекция")
