@@ -6,16 +6,16 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture17 "Предыдущая лекция (17)") **СОДЕРЖАНИЕ (рефераты)**
 [⏹️](https://github.com/stankin/design-part-2/wiki/ "Курсовой проект и экзамен") 
 
-* [ ] [📝 Интеграция транзакционных (OLTP) и аналитических (OLAP) систем.](https://github.com/stankin/design-part-2/wiki/exam18-1 
-"???")
+* [x ] [📝 Интеграция транзакционных (OLTP) и аналитических (OLAP) систем.](https://github.com/stankin/design-part-2/wiki/exam18-1 
+"Сахабетдинов Марат")
 * [ ] [📝 Многомерное моделирование и модель "Свод данных" (Data Vault).](https://github.com/stankin/design-part-2/wiki/exam18-2 
 "???")
 * [ ] [📝 Технологии систем управления эффективностью организации (CPM) и консолидации данных.](https://github.com/stankin/design-part-2/wiki/exam18-3 
 "???")
-* [ ] [📝 Технологии экспертных систем и систем поддержки принятия решений.](https://github.com/stankin/design-part-2/wiki/exam18-4 
-"???")
+* [x] [📝 Технологии экспертных систем и систем поддержки принятия решений.](https://github.com/stankin/design-part-2/wiki/exam18-4 
+"Смирнов Глеб")
 * [x] [📝 Понятие искусственного интеллекта, понятие и технологии машинного обучения.](https://github.com/stankin/design-part-2/wiki/exam18-5 
-"???")
+"Айтжанов Алишер")
 
 **ДОПОЛНИТЕЛЬНО**
 * [💬 Технический комитет 164 «Искусственный интеллект»](https://www.rvc.ru/eco/expertise/tc164/)
