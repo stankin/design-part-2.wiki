@@ -14,8 +14,8 @@
 "???")
 * [ ] [📝 Сборки, выпуски и версии в гибкой разработке (SCRUM).](https://github.com/stankin/design-part-2/wiki/exam05-4 
 "???")
-* [ ] [📝 Понятие и основные методы управления инцидентами.](https://github.com/stankin/design-part-2/wiki/exam05-5 
-"???")
+* [x] [📝 Понятие и основные методы управления инцидентами.](https://github.com/stankin/design-part-2/wiki/exam05-5 
+"Шалаев Данил")
 * [ ] [📝 Понятия проблемы, обходного пути и заплатки.](https://github.com/stankin/design-part-2/wiki/exam05-6 
 "???")
 
