@@ -9,23 +9,23 @@
 * [ ] [📝 Понятие наследования в объектно-ориентированном подходе, связь с понятием и методами классификации.](https://github.com/stankin/design-part-2/wiki/exam12-1 
 "???")
 [👣](https://github.com/stankin/design-2019/wiki/exam_02)
-* [ ] [📝 Понятие инкапсуляции в объектно-ориентированном подходе, ограничения на применение при проектировании баз данных.](https://github.com/stankin/design-part-2/wiki/exam12-2 
-"???")
+* [x] [📝 Понятие инкапсуляции в объектно-ориентированном подходе, ограничения на применение при проектировании баз данных.](https://github.com/stankin/design-part-2/wiki/exam12-2 
+"Петров Никита")
 [👣](https://github.com/stankin/design-2019/wiki/exam_03)
 * [ ] [📝 Понятие полиморфизма в объектно-ориентированном подходе, особенности использования полиморфизма на уровне экземпляров класса.](https://github.com/stankin/design-part-2/wiki/exam12-3 
 "???")
 [👣](https://github.com/stankin/design-2019/wiki/exam_04)
-* [ ] [📝 Проектирование структур хранения данных с использованием диаграмм классов (UML Class Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-4 
-"???")
+* [x] [📝 Проектирование структур хранения данных с использованием диаграмм классов (UML Class Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-4 
+"Бороздин Никита")
 [👣](https://github.com/stankin/design-2019/wiki/exam_09)
 * [ ] [📝 Проектирование сложных взаимосвязей данных с использованием диаграмм объектов (UML Object Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-5 
 "???")
 [👣](https://github.com/stankin/design-2019/wiki/exam_21)
-* [ ] [📝 Проектирование структуры программных и информационных средств с использованием диаграмм компонентов (UML Component Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-6 
-"???")
+* [x] [📝 Проектирование структуры программных и информационных средств с использованием диаграмм компонентов (UML Component Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-6 
+"Сыпачев А. ")
 [👣](https://github.com/stankin/design-2019/wiki/exam_08)
-* [ ] [📝 Проектирование размещения программных и информационных средств с использованием диаграмм развертывания (UML Deployment Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-7 
-"???")
+* [x] [📝 Проектирование размещения программных и информационных средств с использованием диаграмм развертывания (UML Deployment Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-7 
+"Мигунов Н.А.")
 [👣](https://github.com/stankin/design-2019/wiki/exam_22)
 * [ ] [📝 Проектирование и тюнинг взаимодействия программных и информационных средств с использованием диаграмм последовательности (UML Sequence Diagram).](https://github.com/stankin/design-part-2/wiki/exam12-8 
 "???")
