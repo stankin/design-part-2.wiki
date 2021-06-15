@@ -6,15 +6,15 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture15 "Предыдущая лекция (15)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture17 "Следующая лекция (17)") 
 
-* [ ] [📝 Понятие и модели хранилищ данных (DWH).](https://github.com/stankin/design-part-2/wiki/exam16-1 
-"???")
+* [x] [📝 Понятие и модели хранилищ данных (DWH).](https://github.com/stankin/design-part-2/wiki/exam16-1 
+"Камышева Марина")
 * [ ] [📝 Понятия и методы извлечения, очистки и обогащения данных.](https://github.com/stankin/design-part-2/wiki/exam16-2 
 "???")
-* [ ] [📝 Понятия нормализации и дедупликации.](https://github.com/stankin/design-part-2/wiki/exam16-3 
-"???")
-* [ ] [📝 Технологии извлечения, преобразования, загрузки (ETL).](https://github.com/stankin/design-part-2/wiki/exam16-4 
+* [x] [📝 Понятия нормализации и дедупликации.](https://github.com/stankin/design-part-2/wiki/exam16-3 
+"Иванкин Федор")
+* [x] [📝 Технологии извлечения, преобразования, загрузки (ETL).](https://github.com/stankin/design-part-2/wiki/exam16-4 
 "Шерматова")
-* [ ] [📝 Понятие и технологии обработки больших данных..](https://github.com/stankin/design-part-2/wiki/exam16-5 
+* [x] [📝 Понятие и технологии обработки больших данных..](https://github.com/stankin/design-part-2/wiki/exam16-5 
 "Журавлев")
 
 **ДОПОЛНИТЕЛЬНО**
