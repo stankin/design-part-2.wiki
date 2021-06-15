@@ -10,14 +10,14 @@
 "Шаховцев")
 * [x] [📝 Основные элементы графического языка IDEF0.](https://github.com/stankin/design-part-2/wiki/exam07-2 
 "Кривопалова")
-* [ ] [📝 Декомпозиция и обобщение блоков и потоков.](https://github.com/stankin/design-part-2/wiki/exam07-3 
-"???")
+* [x] [📝 Декомпозиция и обобщение блоков и потоков.](https://github.com/stankin/design-part-2/wiki/exam07-3 
+"Никитин Георгий")
 * [x] [📝 Отношения между блоками одной диаграммы.](https://github.com/stankin/design-part-2/wiki/exam07-4 
 "Торхова")
 * [x] [📝 Отношения между блоками различных диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-5 
 "Микешин")
-* [ ] [📝 Формальные правила построения и оформления диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-6
-"???")
+* [x] [📝 Формальные правила построения и оформления диаграмм.](https://github.com/stankin/design-part-2/wiki/exam07-6
+"Гордиенко")
 
 **ДОПОЛНИТЕЛЬНО**
 * [💬 Целеполагание в анализе, проектировании, проектах](https://github.com/stankin/design-part-1/wiki/sem1 "Семинар 1, осень")
