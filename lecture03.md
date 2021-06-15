@@ -10,8 +10,8 @@
 "???")
 * [ ] [📝 Понятие инициатора взаимодействия.](https://github.com/stankin/design-part-2/wiki/exam03-2 
 "???")
-* [ ] [📝 Понятие и алгоритмы диспетчеризации.](https://github.com/stankin/design-part-2/wiki/exam03-3 
-"???")
+* [x] [📝 Понятие и алгоритмы диспетчеризации.](https://github.com/stankin/design-part-2/wiki/exam03-3 
+"Куличкина Юлия")
 * [ ] [📝 Выталкивающее и втягивающее производство.](https://github.com/stankin/design-part-2/wiki/exam03-4 
 "???")
 * [ ] [📝 Планирование запасов.](https://github.com/stankin/design-part-2/wiki/exam03-5 
