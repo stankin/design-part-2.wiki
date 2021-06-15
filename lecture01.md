@@ -14,11 +14,13 @@
 "???")
 * [ ] [📝 Оценка информационных систем с помощью анализа себестоимости по видам деятельности (ABC).](https://github.com/stankin/design-part-2/wiki/exam01-4 
 "???")
-* [ ] [📝 Оценка информационных систем с помощью SWOT-анализа.](https://github.com/stankin/design-part-2/wiki/exam01-5 
-"???")
+* [x] [📝 Оценка информационных систем с помощью SWOT-анализа.](https://github.com/stankin/design-part-2/wiki/exam01-5 
+"Михеева Юлия")
 * [ ] [📝 Оценка информационных систем с помощью анализа видов и последствий отказов (FMEA).](https://github.com/stankin/design-part-2/wiki/exam01-6 
 "???")
 * [ ] [📝 Оценка информационных систем с помощью анализа причинно-следственных связей (диаграммы Исикавы).](https://github.com/stankin/design-part-2/wiki/exam01-7 
 "???")
 
 **ДОПОЛНИТЕЛЬНО**
+* [📃 SWOT-анализ](https://ru.wikipedia.org/wiki/SWOT-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7)
+* [💬 Примеры SWOT-анализа](https://genuspeha.ru/swot-analiz-primeri)
