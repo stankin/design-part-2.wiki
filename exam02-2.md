@@ -1,10 +1,10 @@
 ## Инструменты и терминология бережливого производства.
 
-### Реферат к лекции 2 (18). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
+### Реферат к лекции 16. [Архитектурные ограничения на тестирование и испытания](https://github.com/stankin/design-part-1/wiki/lecture16).
 
-**Выполнила:** [Максимова Ольга](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
+**Выполнил:** [Мирошников Роман](https://github.com/Scadar/PIS_labs)
  
-**Проверил:** [Овчинников Кирилл](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
+**Проверил:** [?](https://github.com/?)
 
 ***
 
