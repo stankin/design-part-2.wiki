@@ -146,7 +146,7 @@
 * Мура: <мура>
 * Мури: <мури>
 
-**9.3 Используемые в разработке паттерны и фреймворки [✋](https://github.com/stankin/design-part-2/wiki/sem1):**
+**9.3 Используемые в разработке паттерны и фреймворки [✋](https://github.com/stankin/design-part-2/wiki/lecture14):**
 
 **9.4 Возможные антипаттерны в модели "как будет" [✋](https://github.com/stankin/design-part-2/wiki/sem4):**
 
