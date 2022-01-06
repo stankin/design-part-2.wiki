@@ -139,16 +139,16 @@
 
 ### 9. Подготовка к интерпретации построенных моделей
 
-#### 9.1 Процессная модель "как было" для сравнения [✋](https://github.com/stankin/design-part-2/wiki/sem2):**
+#### 9.1 Процессная модель "как было" для сравнения [✋](https://github.com/stankin/design-part-2/wiki/sem2):
 
-#### 9.2 Используемые паттерны выявления проблем в модели "как было" [✋](https://github.com/stankin/design-part-2/wiki/sem3):**
+#### 9.2 Используемые паттерны выявления проблем в модели "как было" [✋](https://github.com/stankin/design-part-2/wiki/sem3):
 * Муда: <муда>
 * Мура: <мура>
 * Мури: <мури>
 
-#### 9.3 Используемые в разработке паттерны и фреймворки [✋](https://github.com/stankin/design-part-2/wiki/lecture14):**
+#### 9.3 Используемые для решения наиболее существенных проблем паттерны [✋](https://github.com/stankin/design-part-2/wiki/interpret_model) и фреймворки [✋](https://github.com/stankin/design-part-2/wiki/lecture14), связанные с возможностями автоматизации:
 
-#### 9.4 Возможные антипаттерны в модели "как будет" [✋](https://github.com/stankin/design-part-2/wiki/sem4):**
+#### 9.4 Возможные антипаттерны в модели "как будет" [✋](https://github.com/stankin/design-part-2/wiki/sem4):
 
 | Категория  | Антипаттерн (риск) | Действие по избежанию |
 |---|---|---|
