@@ -4,7 +4,7 @@
 
 > Выполнила [Маслова Яна, ИДБ-18-07](https://github.com/00JaD00/YanaMaslova.github.io)
 
-> Проверил
+> Проверил [Дмитренко Сергей Сергеевич, ИДБ-18-07](https://github.com/Lamysa/dmitrenko.github.io)
 
 ## Проблема
 
