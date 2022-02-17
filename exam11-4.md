@@ -50,4 +50,7 @@ _Суть:_ информация (данные + программы) предс�
 * реорганизация учреждения
 
 Список литературы: 
-* [Информационные системы с базами данных](https://intuit.ru/studies/courses/1095/191/lecture/4967?page=2)
+* [Независимость данных в СУБД](https://coderlessons.com/tutorials/bazy-dannykh/osnovy-subd/11-nezavisimost-dannykh-v-subd)
+* [Независимость программ и данных](https://ozlib.com/975871/tehnika/nezavisimost_programm_dannyh)
+* [Независимость данных](https://studopedia.ru/14_20363_nezavisimost-dannih.html)
+* [Независимость данных](https://www.stud24.ru/information/nezavisimost-dannyh/249614-734592-page1.html)
