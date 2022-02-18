@@ -1,7 +1,7 @@
 ##  Системы управления базами данных (СУБД, DBMS)
 ### **Реферат к лекции 11 (27). [Базы данных](https://github.com/stankin/design-part-2/wiki/lecture11).**
 #### Выполнила: [Каноник Карина Сергеевна](https://github.com/karinakanonik/karinakanonik.github.io) ИДБ-18-06
-#### Проверил: [?](https://github.com/) ИДБ-18-0?
+#### Проверил: [Лскавян Армен Артемович](https://github.com/modernClown/Armen.github.io) ИДБ-18-06
 
 ***
 ## Определение СУБД
