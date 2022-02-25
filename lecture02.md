@@ -24,6 +24,8 @@
 "Федотов Николай")
 * [x] [📝 Общепринятая типология информационных систем. Назначение систем классов MPM и CPM.](https://github.com/stankin/design-part-2/wiki/exam02-9 
 "Иванов Артём")
+* [x] [📝 Общепринятая типология информационных систем. Назначение систем классов LMS и HMS HR.](https://github.com/stankin/design-part-2/wiki/exam02-10 
+"Косилов Глеб")
 
 **ДОПОЛНИТЕЛЬНО**
 * [💬 Сравнение теории ограничений и бережливого производства](https://topsoft.by/amm/sravnenie-teorii-ogranichenij-i-berezhlivogo-proizvodstva/ "Статья в интернете").
