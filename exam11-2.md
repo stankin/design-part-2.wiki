@@ -2,9 +2,8 @@
 ### Реферат к лекции 11 (27). [Базы Данных](https://github.com/stankin/design-part-2/wiki/lecture11)
 ***
 
-### Выполнил: [Николаев Александр](https://github.com/Nikolaev71/Nikolaev71.github.io)
-### Проверила: [Михеева Юлия](https://github.com/juliamikheeva/Mikheeva.github.io)  
-### Группа [ИДБ-17-05](https://github.com/stankin/design-part-2/wiki/list-idb-17-05)
+### Выполнил: [Чернат Николай ИДБ-18-07](https://github.com/DivineLoggika/Nikolai.github.io)
+### Проверила:
 
 ***
 ## Понятие базы данных
