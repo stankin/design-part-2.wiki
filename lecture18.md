@@ -14,7 +14,7 @@
 "???")
 * [x] [📝 Технологии экспертных систем и систем поддержки принятия решений.](https://github.com/stankin/design-part-2/wiki/exam18-4)[👣](https://github.com/stankin/design-part-2/wiki/exam18-4-2021 
 "Смирнов Глеб")
-* [x] [📝 Понятие искусственного интеллекта, понятие и технологии машинного обучения.](https://github.com/stankin/design-part-2/wiki/exam18-5 
+* [x] [📝 Понятие искусственного интеллекта, понятие и технологии машинного обучения.](https://github.com/stankin/design-part-2/wiki/exam18-5)[👣](https://github.com/stankin/design-part-2/wiki/exam18-5-2021 
 "Айтжанов Алишер")
 
 **ДОПОЛНИТЕЛЬНО**
