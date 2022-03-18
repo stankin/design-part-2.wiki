@@ -140,3 +140,6 @@
 2. [Преимущества и недостатки ИИ](https://asu-analitika.ru/10-preimushhestv-i-nedostatkov-iskusstvennogo-intellekta/).
 3. [Подходы ИИ](https://studfile.net/preview/7510023/page:2/).
 4. [Активное обучение](https://neerc.ifmo.ru/wiki/index.php?title=Активное_обучение).
+5. [Прогнозирование временных рядов](https://vc.ru/finance/148920-prognozirovanie-s-pomoshchyu-vremennyh-ryadov)
+6. [Биржевой технический анализ](https://dic.academic.ru/dic.nsf/fin_enc/11326).
+7. [Прогнозирование ухода клиентов](https://vc.ru/marketing/162408-sistema-prognoza-ottoka-klientov).
