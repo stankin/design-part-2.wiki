@@ -143,3 +143,4 @@
 5. [Прогнозирование временных рядов](https://vc.ru/finance/148920-prognozirovanie-s-pomoshchyu-vremennyh-ryadov)
 6. [Биржевой технический анализ](https://dic.academic.ru/dic.nsf/fin_enc/11326).
 7. [Прогнозирование ухода клиентов](https://vc.ru/marketing/162408-sistema-prognoza-ottoka-klientov).
+8. [Сферы применения машинного обучения](http://sewiki.ru/Машинное_обучение)
