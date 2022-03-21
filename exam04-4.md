@@ -3,7 +3,7 @@
 
 **Выполнил:** [Заливалов А.Ю. ИДБ-18-07](https://github.com/AlekseyGitPub/aleksey.github.io)
 
-**Проверил:** 
+**Проверил:** [Пацюк В.В. ИДБ-18-07](https://github.com/NAF-FLY/vadim.github.io)
 
 ***
 
