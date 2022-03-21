@@ -1,9 +1,9 @@
 ## Языки определения (DDL), управления (DCL) и манипулирования (DML) данными                                  
 ### Реферат к лекции 11 (27). [Базы Данных](https://github.com/stankin/design-part-2/wiki/lecture11)
 
-**Выполнил:** Пацюк В.В. ИДБ-18-07
+**Выполнил:** [Пацюк В.В. ИДБ-18-07](https://github.com/NAF-FLY/vadim.github.io)
 
-**Проверил:** Заливалов А.Ю. ИДБ-18-07
+**Проверил:** [Заливалов А.Ю. ИДБ-18-07](https://github.com/AlekseyGitPub/aleksey.github.io)
 
 ***
 
