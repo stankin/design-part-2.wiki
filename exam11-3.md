@@ -1,8 +1,8 @@
 # Категории информации в автоматизированных системах.
 ### Реферат к лекции 11 (27): [Базы данных.](https://github.com/stankin/design-part-2/wiki/lecture11)
 
-### Выполнил: [Волков Алексей](https://github.com/alexvolk228/VolkovAlexey.github.io) ИДБ-17-06
-### Проверил: [Николай Шульга](https://github.com/NikolaiShu/ShulgaNikolay.github.io) ИДБ-17-06
+### Выполнил: [Рогозина Наталия](https://github.com/fireru277/fireru277.github.io/wiki/Курсовой-проект) ИДБ-18-05
+### Проверил: [Богач Борис](https://github.com/Yorick55/Yorick55.github.io/wiki/Лабораторные-1-3) ИДБ-18-05
 
 ### Определения информации и автоматизированных систем
 
