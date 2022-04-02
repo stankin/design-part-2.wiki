@@ -1,15 +1,15 @@
 ## Понятия деятельности, управления, механизма.
 ### Реферат к лекции 8. [Методика разработки функциональных моделей в нотации IDEF0](https://github.com/stankin/design-part-2/wiki/lecture08)
 
-**Выполнил:** [Молдобаев Исламбек](https://github.com/imoldobaew/imoldobaew.github.io) ИДБ-17-06
+**Выполнил:** [Баркан Александр](https://github.com/AlexandrBarkan) ИДБ-18-05
 
-**Проверил** [Дмитрий Журавлев](https://github.com/ZhuravlevD/projectIS) ИДБ-17-06
+**Проверил** [Шевляков Кирилл](https://github.com/Magystr) ИДБ-18-05
 
 # Понятия деятельности, управления, механизма.
 
 На следующем рисунке показаны основные элементы графической нотации IDEF0.
 
-![](https://www.sites.google.com/site/anisimovkhv/_/rsrc/1605746916230/learning/pris/lecture/tema6/tema6_2/IDEF0_GrafNot.png)
+![](http://drive.google.com/uc?export=view&id=1TRgKLU38xd8WWT-Z78vWRlB4TYl9BKCe)
 
 Прямоугольник представляет собой **функцию (деятельность, процесс, операцию, действие, работу)**, которая имеет фиксированную цель и приводит к некоторому конечному результату.
 
