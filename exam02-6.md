@@ -134,8 +134,7 @@ SCADA-система – это инструментальная програм�
      * Удобная среда разработки отчетов позволяет легко и быстро подготовить отформатированные и насыщенные информацией отчеты.
 
 ### Источники
-1. [Лекция. Понятие информационной системы. Задачи и функции ИС]
-()https://studopedia.ru/3_9102_lektsiya--ponyatie-informatsionnoy-sistemi-zadachi-i-funktsii-is.html
+1. [Лекция. Понятие информационной системы. Задачи и функции ИС](https://studopedia.ru/3_9102_lektsiya--ponyatie-informatsionnoy-sistemi-zadachi-i-funktsii-is.html)
 2. [MES-системы: функции и преимущества
 ](https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:MES-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B_-_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8_%D0%B8_%D0%BF%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0)
 3. [ISA95, Enterprise-Control System Integration](https://www.isa.org/standards-and-publications/isa-standards/isa-standards-committees/isa95)
