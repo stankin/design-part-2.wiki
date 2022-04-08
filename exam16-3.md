@@ -49,7 +49,7 @@
 Ниже приведен пример записей позиций, которые до нормализации было невозможно определить, как дубли (сверху). После проведения нормализации стало очевидно, что эти позиции – идентичные сущности (снизу).
 
 ![дубли](https://www.datareon.ru/img/posle%20privedeniya%20zapisey%20nomenklatury%20k%20edinomu%20shablonu%20udayetsya%20vyyavit%20dubli.png)
-
+![дедупликация](https://github.com/Grihaa/andrew.github.io/blob/main/deduplication_diagram.jpg?raw=true)
 ### Источники
 1. [Нормализация нормативно-​справочной информации](http://www.sdi-solution.ru/index.php/support/support-2)
 2. [Нормализация нормативно-справочной информации](https://www.datareon.ru/uslugi-integracii-informacionnyh-sistem/normalizatsiya-nsi/)
