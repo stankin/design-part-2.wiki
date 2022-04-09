@@ -69,7 +69,5 @@
 [Базовые основы персонального тайм-менеджмента: учимся жить эффективнее](https://www.b17.ru/blog/time_management/)
 
 
-[Если тайм-менеджмент — это снова не про вас. Джедайские техники, как экономить мыслетопливо](https://probusiness.io/management/3222-esli-taym-menedzhment-eto-snova-ne-pro-vas-dzhedayskie-tekhniki-kak-ekonomit-mysletoplivo.html)
-
  
 
