@@ -1,6 +1,6 @@
-## Управление личным временем (персональный тайм-менеджмент).
+# Управление личным временем (персональный тайм-менеджмент).
+## Реферат к лекции 4 (6) [Управление сроками](https://github.com/stankin/design-part-2/wiki/lecture04)
 
-### Реферат к лекции 4 "Управление сроками" [✋](https://github.com/stankin/design-part-2/wiki/lecture04)
 ### Выполнил: [Трохина Ирина ИДБ-18-05](https://github.com/stankin/design-part-2/wiki/exam04-6)
 ### Проверил: [Нуржасаров Корган ИДБ-18-05](https://github.com/stankin/design-part-2/wiki/exam05-5)
 
