@@ -2,9 +2,9 @@
 
 ### Реферат к лекции 2 (18). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
 
-**Выполнил:** [Медведев Илья](https://github.com/IlyaMedvedew/Medvedew.github.io)
+**Выполнил:** [Модин Кирилл](https://github.com/KiriLLModin/KirillStankinRepo)
  
-**Проверила:** [Максимова Ольга](https://github.com/petiteprincesse/MaksimovaOlga.github.io)
+**Проверила:** [Кузьмин Антон](https://github.com/Gorgeouskad/gorgeouskad.github.io)
 
 ***
 
@@ -85,7 +85,7 @@
 * Документооборот предприятия.
 * Анализ результатов хозяйственной деятельности.
 
-### Ссылки
+### Источники
 
 * [Информационная система (ИС)](http://www.kremlin.ru/acts/bank/24157)
 * [Элементы MRP – систем](https://corpsys.ru/articles/archives/mrp.aspx)
@@ -96,7 +96,6 @@
 * [Решаемые задачи ERP систем](https://studwood.ru/1086545/menedzhment/sistemy_zadachi_funktsii)
 
 ```diff
-! 1. Добавить источники
 ! 2. По смыслу не обозначена разница между основным назначением ERP, их доп.функциями и набором функций различных продуктов, которые называются "ERP"
 ! 3. Проблема: много заимствований, но нет своих примеров
 ```
