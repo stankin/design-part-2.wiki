@@ -92,4 +92,4 @@
 * [Федеральный закон "О коммерческой тайне" от 29.07.2004 N 98-ФЗ](http://www.consultant.ru/document/cons_doc_LAW_48699/)
 * [Информация в автоматизированных системах](https://cde.osu.ru/demoversion/course100/Doc/01/1_3.html)
 * [Структурируемость](http://fevt.ru/load/strukturirovannost_sistem/64-1-0-1793)
-*[Реферат](https://topuch.ru/razbiraemsya-v-terminologii-regulyatorov/index.html)
+* [Реферат](https://topuch.ru/razbiraemsya-v-terminologii-regulyatorov/index.html)
