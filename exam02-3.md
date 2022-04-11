@@ -118,8 +118,3 @@
 * [ERP (Enterprise Resource Planning) системы](https://neftegaz.ru/tech-library/menedzhment/142442-erp-sistema/)
 * [Функции ERP систем](http://www.erp-online.ru/erp/functions/)
 * [Решаемые задачи ERP систем](https://studwood.ru/1086545/menedzhment/sistemy_zadachi_funktsii)
-
-```diff
-! 2. По смыслу не обозначена разница между основным назначением ERP, их доп.функциями и набором функций различных продуктов, которые называются "ERP"
-! 3. Проблема: много заимствований, но нет своих примеров
-```
