@@ -71,3 +71,5 @@ Data Vault состоит из трех основных компонентов 
 1. Проектирование и разработка хранилищ данных DWH. (http://biweb.ru/services/development-data-warehouse-dwh)
 2. Обзор гибких методологий проектирования DWH. (https://habr.com/ru/company/glowbyte/blog/515940/)
 3. Основные подходы к архитектуре Хранилищ данных. (http://iso.ru/ru/press-center/journal/2056.phtml)
+4. Что такое Data Warehouse. (https://cloud.mts.ru/cloud-thinking/blog/data-warehouse/)
+5. Хранилище данных. (https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
