@@ -2,7 +2,7 @@
 
 ## Реферат к лекции 6(22) [Проектирование конфигурационного управления](https://github.com/stankin/design-part-2/wiki/lecture06)
 ### Выполнил: [Козарезов Денис](https://github.com/DenisKozarezov/DenisKozarezov.github.io)
-### Проверил: Крупенко Илья
+### Проверил: [Крупенко Илья](https://github.com/Kolyamba2007/Ilya.github.io)
 ### Группа: ИДБ-18-08
 
 ***
