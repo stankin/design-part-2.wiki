@@ -63,9 +63,9 @@ Doxygen — консольная программа в духе классиче
 * разбивка документа на отдельные части (тематические карты).
 
 
-### Источники:
-[Идеальная и реальная документация программных продуктов](http://smartsourcing.ru/blogs/poleznye_tehnologii_i_produkty/961)
+## Источники:
+1. [Идеальная и реальная документация программных продуктов](http://smartsourcing.ru/blogs/poleznye_tehnologii_i_produkty/961)
 
-[Документирование в разработке ПО](https://habrahabr.ru/post/215837/)
+2. [Документирование в разработке ПО](https://habrahabr.ru/post/215837/)
 
-[10 инструментов для безупречного документирования кода](http://blog.liveedu.tv/10-best-code-documentation/)
+3. [10 инструментов для безупречного документирования кода](http://blog.liveedu.tv/10-best-code-documentation/)
