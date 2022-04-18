@@ -52,6 +52,7 @@
 ### Литература
 [Черный ящик. Белый ящик"](https://studopedia.ru/3_36368_cherniy-yashchik-beliy-yashchik.html)  
 [Модель состава системы](https://studfile.net/preview/6234728/page:4/)
+[Модель структуры системы](https://studref.com/534592/informatika/model_struktury_sistemy)
 
 
 ### Ссылки
