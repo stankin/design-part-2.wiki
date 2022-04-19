@@ -116,7 +116,7 @@ Scrum - методология гибкой разработки ПО, кото�
 1. [Лекция 5. Управление требованиями, изменениями, инцидентами](https://github.com/stankin/design-part-2/wiki/lecture05)
 2. Карл И.Вигерс. Разработка требований к программному обеспечению.
 3. Э.Стеллман, Д.Грин. Постигая Agile. Ценности, принципы, методологии.
-4. [Спринты - Atlassian](https://www.atlassian.com/ru/agile/scrum/sprints)
-5. [Словарь терминов Scrum — ScrumTrek](https://scrumtrek.ru/blog/agile-scrum/scrum-glossary/)
-6. [Управление требованиями](https://habr.com/ru/company/ds/blog/534580/)
+4. [Управление требованиями](https://habr.com/ru/company/ds/blog/534580/)
+5. [Спринты - Atlassian](https://www.atlassian.com/ru/agile/scrum/sprints)
+6. [Словарь терминов Scrum — ScrumTrek](https://scrumtrek.ru/blog/agile-scrum/scrum-glossary/)
 7. [Как оценивать задачи по методу Planning Poker](https://skillbox.ru/media/management/planning_poker/)
