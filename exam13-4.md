@@ -2,9 +2,9 @@
 
 **Реферат к лекции 13** [Проектирование по шаблонам (паттернам).](https://github.com/stankin/design-part-2/wiki/lecture13)
 
-**Выполнил:** [Филиппов Юрий](https://github.com/monpase007/laba.github.io) 
+**Выполнил:** [Михайлов Даниил](https://github.com/daniyani/DMikhailov.github.io) 
 
-**Проверил:** [Поздеев Виктор](https://github.com/viktorpozdeev/-viktorpozdeev-.github.io) 
+**Проверил:** [Жабко Анастасия](https://github.com/Nastya-Zhabko/Zhabko_A.A.) 
 
 
 
