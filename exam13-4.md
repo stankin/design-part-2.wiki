@@ -1,6 +1,6 @@
 ## Шаблоны фреймворков
 
-**Реферат к лекции 13** [Проектирование по шаблонам (паттернам).](https://github.com/stankin/design-part-2/wiki/lecture13)
+## **Реферат к лекции 13** [Проектирование по шаблонам (паттернам).](https://github.com/stankin/design-part-2/wiki/lecture13)
 
 **Выполнил:** [Михайлов Даниил](https://github.com/daniyani/DMikhailov.github.io) 
 
