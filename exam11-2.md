@@ -3,7 +3,7 @@
 ***
 
 ### Выполнил: [Чернат Николай ИДБ-18-07](https://github.com/DivineLoggika/Nikolai.github.io)
-### Проверил:
+### Проверил: [Еремин Илья, ИДБ-18-07](https://github.com/lulu2kan/lulu2kan.github.io)
 
 ***
 ## Понятие базы данных
