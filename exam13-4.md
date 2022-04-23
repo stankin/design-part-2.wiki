@@ -4,7 +4,7 @@
 
 **Выполнил:** [Михайлов Даниил](https://github.com/daniyani/DMikhailov.github.io) 
 
-**Проверил:** [Жабко Анастасия](https://github.com/Nastya-Zhabko/Zhabko_A.A.) 
+**Проверила:** [Жабко Анастасия](https://github.com/Nastya-Zhabko/Zhabko_A.A.) 
 
 
 
