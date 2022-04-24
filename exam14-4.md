@@ -4,7 +4,7 @@
 
 **Выполнил:** [Крючков Павел](https://github.com/bagofpockets)
  
-**Проверила:**
+**Проверила:** [Парфенова Анастасия](https://github.com/Parofeen)
 
 ***
 
