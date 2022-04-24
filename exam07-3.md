@@ -21,11 +21,11 @@
 
 Рассмотрим нулевой и первый уровень:
 
-![4](https://github.com/vivatgeorge/nikitin/blob/main/primer1.jpg)
+![4](https://github.com/Leo-alt-droid/Leonid-Cheshkov/blob/main/lab1/изображение_2022-04-24_161014151.png)
 
-На диаграмме уровня выше мы так же заметим, что в качестве входной стрелки присутствует только "средства коммуникации"
 
-![4](https://github.com/vivatgeorge/nikitin/blob/main/primer2.jpg)
+
+![4](https://github.com/Leo-alt-droid/Leonid-Cheshkov/blob/main/lab1/123.png)
 
 
 
