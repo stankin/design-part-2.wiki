@@ -1,10 +1,9 @@
-***
-# Основные элементы графического языка IDEF0.
-### Реферат к лекции 7 (2). [Семантика нотации IDEF0.](https://github.com/stankin/design-part-2/wiki/lecture07).
+## Основные элементы графического языка IDEF0.
+### Реферат к лекции 7 (2). [Семантика нотации IDEF0](https://github.com/stankin/design-part-2/wiki/lecture07).
 
-**Выполнил:** [Крючков Павел](https://github.com/bagofpockets)
+**Выполнила:** [Парфенова Анастасия](https://github.com/Parofeen)
  
-**Проверила:** [Парфенова Анастасия](https://github.com/Parofeen)
+**Проверил:** 
 
 ***
 ## Предыстория  
