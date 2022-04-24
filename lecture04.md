@@ -6,8 +6,8 @@
 [◀️](https://github.com/stankin/design-part-2/wiki/lecture03 "Предыдущая лекция (3)") **СОДЕРЖАНИЕ (рефераты)**
 [▶️](https://github.com/stankin/design-part-2/wiki/lecture05 "Следующая лекция (5)") 
 
-* [ ] [📝 Иерархическая структура работ и сетевое планирование.](https://github.com/stankin/design-part-2/wiki/exam04-1 
-"???")
+* [x] [📝 Иерархическая структура работ и сетевое планирование.](https://github.com/stankin/design-part-2/wiki/exam04-1 
+"Крупенко")
 * [x] [📝 Метод оценки и анализа проектов (PERT) и его математические основы.](https://github.com/stankin/design-part-2/wiki/exam04-2 
 "???")
 * [ ] [📝 Понятие критического пути и алгоритмы его расчета.](https://github.com/stankin/design-part-2/wiki/exam04-3 
