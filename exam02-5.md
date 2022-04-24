@@ -2,9 +2,9 @@
 
 ### Реферат к лекции 2 (18). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
 
-**Выполнил:** [Овчинников Кирилл](https://github.com/Kiruhas/KirillOvchinnikov.github.io)
+**Выполнил:** [Маркин Н.Д. ]()
 
-**Проверил:** [X X]()
+**Проверил:** [Семениченко Д.В.]()
 
 ***
 
