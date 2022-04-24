@@ -40,6 +40,17 @@
 #### Шаг 5. Назначаем ответственных ####
 Это последняя стадия декомпозиции. За каждой задачей закрепляется представитель исполнителя, который будет отвечать за неё и участвовать в каждом из этапов работы.
 
+## Виды графического исполнения ИСР
+
+#### Контурная структура ####
+![image](https://netology.ru/blog/wp-content/uploads/2022/02/image3.png)
+
+#### Иерархическая таблица ####
+![image](https://netology.ru/blog/wp-content/uploads/2022/02/wbs_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.png)
+
+#### Древовидная структура ####
+![image](https://netology.ru/blog/wp-content/uploads/2022/02/image1.png)
+
 ### Источники
 
 1. [Технология иерархической структуры работ](http://projectimo.ru/planirovanie-proekta/ierarkhicheskaya-struktura-rabot-proekta.html).
