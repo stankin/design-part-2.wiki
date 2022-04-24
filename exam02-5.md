@@ -1,6 +1,6 @@
 ## Общепринятая типология информационных систем. Назначение систем классов WMS и TMS.
 
-### Реферат к лекции 2 (18). [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
+### Реферат к лекции 2. [Типологии информационных систем](https://github.com/stankin/design-part-2/wiki/lecture02).
 
 **Выполнил:** [Маркин Н.Д. ](https://github.com/MarkinNikita/MARKIN)
 
