@@ -10,8 +10,8 @@
 "???")
 * [ ] [📝 Понятие и основные методы управления требованиями.](https://github.com/stankin/design-part-2/wiki/exam05-2 
 "???")
-* [ ] [📝 Понятие и основные методы управления изменениями.](https://github.com/stankin/design-part-2/wiki/exam05-3 
-"???")
+* [x] [📝 Понятие и основные методы управления изменениями.](https://github.com/stankin/design-part-2/wiki/exam05-3 
+"Салип Даниил")
 * [ ] [📝 Сборки, выпуски и версии в гибкой разработке (SCRUM).](https://github.com/stankin/design-part-2/wiki/exam05-4 
 "???")
 * [x] [📝 Понятие и основные методы управления инцидентами.](https://github.com/stankin/design-part-2/wiki/exam05-5 
