@@ -104,3 +104,10 @@
  - Обновляет модель прогнозирования согласно тому, насколько действие продвинуло агента ближе к цели либо отдалило его от нее.
 
 Повторяя данный процесс, агент учится принимать наиболее оптимальные действия в каждой ситуации.
+
+
+### Источники 
+* [Классификация ИА](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B0%D0%B3%D0%B5%D0%BD%D1%82)
+* [Агент и среда](https://lpgenerator.ru/blog/2016/09/02/intellektualnye-agenty-vzglyad-na-optimizaciyu-konversii-s-tochki-zreniya-ai/)
+* [Характеристики СРВ](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8)
+* [Определение СРВ](http://hpc-education.ru/files/lectures/2011/elsukova/lectures/lec/lec1.html)
