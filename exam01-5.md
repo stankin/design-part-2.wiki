@@ -77,5 +77,5 @@ ________________________________________________________________________________
 
 ### Источники
 [SWOT-анализ](https://ru.wikipedia.org/wiki/SWOT-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7) <br/>
-[Примеры SWOT-анализа](https://genuspeha.ru/swot-analiz-primeri) <br/>
+[SWOT-анализ: примеры, вопросы, матрица решений, план мероприятий](https://genuspeha.ru/swot-analiz-primeri) <br/>
 [SWOT-анализ с примерами](https://esputnik.com/blog/swot-analiz-s-primerami)<br/>
