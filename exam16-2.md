@@ -59,3 +59,12 @@
 
 **Источники** 
 -----------
+[Informatica ETL](http://www.informatica.com)
+
+[Data Integrator](http://www.businessobjects.com)
+
+[Data Quality](https://www.worldcat.org/title/data-quality-the-accuracy-dimension/oclc/52356695)
+
+[Обзор инструментов качества данных](https://habr.com/ru/post/548398/)
+
+[Введение в ETL](http://bourabai.ru/tpoi/olap01-9.htm#13)
