@@ -51,4 +51,11 @@ Feature driven development (FDD) — методология, которая об
 * FDD больше подходит для больших проектов. Небольшие команды разработки не смогут прочувствовать все преимущества данного подхода;
 * значительные затраты на внедрение и обучение.
 
+### Источники
+
+1. [Habr: Feature Driven Development](https://habr.com/ru/company/it-guild/blog/341932/%23:~:text%3DFeature%2520driven%2520development%2520(FDD)%2520%25E2%2580%2594,%25D0%25BF%25D0%25BE%25D0%25BB%25D0%25B5%25D0%25B7%25D0%25BD%25D1%258B%25D1%2585%2520%25D1%2581%2520%25D1%2582%25D0%25BE%25D1%2587%25D0%25BA%25D0%25B8%2520%25D0%25B7%25D1%2580%25D0%25B5%25D0%25BD%25D0%25B8%25D1%258F%2520%25D0%25BA%25D0%25BB%25D0%25B8%25D0%25B5%25D0%25BD%25D1%2582%25D0%25B0.&ved=2ahUKEwjGytCb0NT3AhWCRPEDHUe3BI8QFnoECAoQAw)
+2. [Методологии разработки](https://www.weblineindia.com/blog/top-15-software-development-methodologies/#sdm9)
+3. [worksolutions: driven development](https://worksolutions.ru/blog/driven-development/)
+3. [Википедия](https://ru.wikipedia.org/wiki/Feature_driven_development)
+
 ![scheme](https://github.com/sickwick/scherbakov.github.io/blob/main/feature-driven-model-methodology_webineindia.png)
