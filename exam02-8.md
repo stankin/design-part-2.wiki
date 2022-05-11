@@ -95,4 +95,4 @@ PDM-системы возникли из традиционной деятель
 
 * [PDM vs PLM What are the Differences? - Welp Magazine](https://welpmagazine.com/pdm-vs-plm-what-are-the-differences/)
 
-[Можно ли функционал MDM реализовать в PDM-системе? Насколько такой подход эффективен?](https://sapr.ru/article/25924)
+* [Можно ли функционал MDM реализовать в PDM-системе? Насколько такой подход эффективен?](https://sapr.ru/article/25924)
