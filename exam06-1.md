@@ -69,4 +69,4 @@
 * [Принципы программной инженерии](https://computer-museum.ru/books/lavrischeva_3_basics.pdf)
 
 ### Подготовил: [Денисов Илья ИДБ-18-05](https://github.com/ilya0667)
-### Проверил : [Владислав Ситников](https://github.com/CblNCoBaKu)
+### Проверил : [Владислав Ситников ИДБ-18-05](https://github.com/CblNCoBaKu)
