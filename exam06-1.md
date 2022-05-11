@@ -68,5 +68,5 @@
 * [Системная инженерия](https://gtmarket.ru/concepts/7110#t4)
 * [Принципы программной инженерии](https://computer-museum.ru/books/lavrischeva_3_basics.pdf)
 
-### Подготовила: [Вебер Виктория](https://github.com/viveber/VeberVA)
-### Проверил (а): [Шалаев Данил](https://github.com/Dsgjrk/shalaev.github.io)
+### Подготовил: [Денисов Илья ИДБ-18-05](https://github.com/ilya0667)
+### Проверил : [Владислав Ситников](https://github.com/CblNCoBaKu)
