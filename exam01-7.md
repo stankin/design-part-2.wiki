@@ -45,3 +45,5 @@
 
 ***
 ## Список литературы
+- [Диаграмма Исикавы](http://beltop.ru/uploads/2021/bk/20.pdf)
+- [Конструктор диаграмм Исикавы от Canva](https://www.canva.com/ru_ru/grafiki/diagrammy-isikavy/)
