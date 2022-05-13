@@ -8,7 +8,7 @@
 
 * [x] [📝 Понятие и модели хранилищ данных (DWH).](https://github.com/stankin/design-part-2/wiki/exam16-1 
 "Камышева Марина")
-* [ ] [📝 Понятия и методы извлечения, очистки и обогащения данных.](https://github.com/stankin/design-part-2/wiki/exam16-2 
+* [x] [📝 Понятия и методы извлечения, очистки и обогащения данных.](https://github.com/stankin/design-part-2/wiki/exam16-2 
 "???")
 * [x] [📝 Понятия нормализации и дедупликации.](https://github.com/stankin/design-part-2/wiki/exam16-3 
 "Иванкин Федор")
