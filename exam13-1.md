@@ -1,7 +1,7 @@
 ## Шаблоны моделирования процессов и событий.
 ### Реферат к лекции 13 (29). [Шаблоны проектирования систем](https://github.com/stankin/design-part-2/wiki/lecture13).
 
-**Выполнил: [Позднышева Дарья](https://github.com/DaryaPozdnysheva)**
+**Выполнила: [Позднышева Дарья](https://github.com/DaryaPozdnysheva)**
  
 **Проверил: [Тиняков Даниил](https://github.com/TinyakovD)**
 
