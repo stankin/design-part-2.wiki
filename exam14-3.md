@@ -2,7 +2,7 @@
 ### Реферат к лекции 14 [Шаблоны проектирования программ и баз данных](https://github.com/stankin/design-part-2/wiki/lecture14)
 
 ####  Выполнил: [Гулан Адриан](https://github.com/Adrianechhh/GulanA), ИДБ-18-08
-####  Проверил: 
+####  Проверил: [Сидоров Михаил](https://github.com/SidorovMiha?tab=repositories), ИДБ-18-05
 
 ---
 ## ACID
