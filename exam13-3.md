@@ -4,7 +4,7 @@
 
 **Разработала:** [Кузнецова Кристина](https://github.com/Muchenie-2020/kristina.github.io), ИДБ-18-06.
 
-**Проверил:** 
+**Проверил:** [Цацурина Анастасия](https://github.com/Nastya348738/Nastya348738.github.io/wiki), ИДБ-18-06.
 
 ![](https://github.com/Muchenie-2020/kristina.github.io/blob/main/image/Цифровая%20трансформация.png)
 
