@@ -4,7 +4,7 @@
 
 **Выполнил:** [Меликян Георгий](https://github.com/GeorgeMelikyan/design.github.io), группа ИДБ-18-06
 
-**Проверил:** [Никто](Никто), группа ИДБ-18-06
+**Проверил:** [Зиновьев Владислав](https://github.com/ZinovevVlad/ZinovevVlad.github.io/wiki) ИДБ-18-05
 
 ## Что такое миграция?
 
