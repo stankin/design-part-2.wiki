@@ -141,7 +141,7 @@ _Наглядным примером паттерна **проектирован
 
 <details><summary><b>ИДБ-19-05</b></summary>
 
-#### [Белобородов Данила](https://github.com/Shumaroz), [Антипин Данила](https://github.com/Gerlary), [Волков Роман](https://github.com/romanvolkov999), [Бастрыкин Сергей](https://github.com/LosLavandos), [Никитина Ангелина](https://github.com/LinaWandel)
+#### [Белобородов Данила](https://github.com/Shumaroz), [Антипин Данила](https://github.com/Gerlary), [Волков Роман](https://github.com/romavolkov999), [Бастрыкин Сергей](https://github.com/LosLavandos), [Никитина Ангелина](https://github.com/LinaWandel)
 
 **Задача**: Продать как можно больше хлебобулочных изделий.
 
@@ -194,7 +194,5 @@ A (Act):
 4.2. Выявляется отклонения от плановых показателей
 4.3. Выявляются отклонения фактических продаж (увеличение или уменьшение продаж) от плановых показателей
 4.4. Формируются требования по улучшению дизайна и оптимизации работы приложения
-
-
 
 </details>
