@@ -195,7 +195,7 @@ A (Act):
 4.3. Выявляются отклонения фактических продаж (увеличение или уменьшение продаж) от плановых показателей
 4.4. Формируются требования по улучшению дизайна и оптимизации работы приложения
 
-#### [Лыков Даниил](https://github.com/dokl57), [Чуйко Вероника](https://github.com/ChuikoVeronika), Фёдорова Алёна, [Скамьина Эмилия](https://github.com/milllllik)
+#### [Лыков Даниил](https://github.com/dokl57), [Чуйко Вероника](https://github.com/ChuikoVeronika), [Фёдорова Алёна](https://github.com/AlenOCHKA21), [Скамьина Эмилия](https://github.com/milllllik)
 
 Изображение 1, изначальный процесс:
 ![test](https://sun9-85.userapi.com/impg/3k669NeCzimu1UjHPUbIKFFn_WCRsCyvgZ9V8Q/v5Ijd3pDh58.jpg?size=1176x818&quality=96&sign=973726b46a6aa63b90e3f4ccbc4278f6&type=album)
