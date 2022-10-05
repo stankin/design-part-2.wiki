@@ -204,4 +204,14 @@ A (Act):
 Изображение 3, КАК СТАЛО (добавление станка с ЧПУ):
 ![test](https://sun9-9.userapi.com/impg/fL_jpPn_9lkxNJAuBi3EqE5SPiqkr37USXRjSA/LZrhoNkCwXM.jpg?size=1068x741&quality=96&sign=34b85fda64ad0009598203616a241368&type=album)
 
+
+#### [Кладовщиков Дмитрий](https://github.com/Zeber0), [Хлудов Илья](https://github.com/MrShims), [Ращенко Алексей](https://github.com/Deztract), [Устинов Андрей](https://github.com/1JustLuck1)
+
+Тема семинаров (2-4): (Малое-Среднее) Производство пиццы.
+процессная модель "как было"(1):
+![img](https://i.imgur.com/BUvTzKH.png)
+процессная модель "как будет"(2-3):
+![img](https://i.imgur.com/XTl9xuY.png)
+![img](https://i.imgur.com/qIalr8V.png)
+
 </details>
