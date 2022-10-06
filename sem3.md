@@ -65,6 +65,7 @@
 </details>
 
 <details><summary><b>ИДБ-19-06</b></summary>
+
 #### [Попова Алина](https://github.com/nodisoap), [Николаева Ангелина](https://github.com/angelnnik), [Деминова Юлиана](https://github.com/dielellis), [Рогатов Арсений](https://github.com/arsenyrogatov), [Шуткова Алина](https://github.com/shutkxva) 
 
 Тема семинаров (2-4): Процесс оборота лекарственных средств в аптеке.
