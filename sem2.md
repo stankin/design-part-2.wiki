@@ -255,7 +255,7 @@ A (Act):
 
 <details><summary><b>ИДБ-19-07</b></summary>
 
-#### [Борисова Александра](https://github.com/BorAlex7), [Маргита Елизавета](https://github.com/Bublock), [Клишина Анастасия](https://github.com/AV-Klishina), [Бириков Максим]()
+#### [Борисова Александра](https://github.com/BorAlex7), [Маргита Елизавета](https://github.com/Bublock), [Клишина Анастасия](https://github.com/AV-Klishina), [Бириков Максим](), [Силенок Даниил Витальевич]()
 
 **Процесс взятия книги в библиотеке (библиотечная картотека).**
 
