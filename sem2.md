@@ -214,6 +214,13 @@ A (Act):
 ![img](https://i.imgur.com/XTl9xuY.png)
 ![img](https://i.imgur.com/qIalr8V.png)
 
+#### Клименко Диана, Михайлуца Надежда, [Салова София](https://github.com/lavanderhedgahog)
+Как было:
+![img](https://github.com/lavanderhedgahog/axoloTLEN/blob/main/%D0%B1%D0%B5%D0%B7.jpg)
+Как стало:
+![img](https://github.com/lavanderhedgahog/axoloTLEN/blob/main/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0.jpg)
+В результате автоматизации часть действий администратора были перенесены на систему, тем самым была уменьшена нагрузка и доля человеческих ошибок.
+
 </details>
 
 <details><summary><b>ИДБ-19-06</b></summary>
