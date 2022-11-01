@@ -91,5 +91,5 @@
 ### Источники ###
 [Понятие FMEA-анализа](https://iambuilding.ru/stati/kaizen/fmea/)  
 [Виды FMEA-анализа](https://cyberleninka.ru/article/n/fmea-analiz-kak-odin-iz-kompleksnyh-metodov-effektivnogo-upravleniya-kachestvom/viewer)  
-[Принципы FMEA-анализа и составляющие оценки](https://docs.yandex.ru/docs/view?tm=1667285663&tld=ru&lang=ru&name=FMEA_new-quality.pdf&text=fmea%20принципы&url=https%3A%2F%2Fnew-quality.ru%2Flib%2FF)  
+[Принципы FMEA-анализа и составляющие оценки](https://studfile.net/preview/2015097/page:4/)  
 [Методология FMEA-анализа](http://www.kconsult-cis.com/fmea-fmeca.html)  
