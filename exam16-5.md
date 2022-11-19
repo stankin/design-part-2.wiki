@@ -1,7 +1,7 @@
 <details>
 <summary>ИДБ-18-07</summary>
 
-## Понятие и технологии обработки больших данных.
+##  Понятие и технологии обработки больших данных 
 ### Реферат к лекции 16. [Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16)
 
 **Выполнил:** Выполнил: Павлов Андрей, ИДБ-18-07
@@ -95,7 +95,7 @@
 
 
 ***
-# Понятие и технологии обработки больших данных
+# [◀️](https://github.com/stankin/design-part-2/wiki/exam16-4) Понятие и технологии обработки больших данных [▶️](https://github.com/stankin/design-part-2/wiki/exam17-1)
 ### Реферат к лекции 16. [Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16) <p>
 
 **Выполнил**: [Утенкова Е.А.](https://github.com/Youel-jpg), группа ИДБ-19-06 <p>
