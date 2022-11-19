@@ -38,6 +38,7 @@ _Очистка данных_ – процесс выявления и испр�
 -----------
 1. [Основные понятия обработки данных](https://studfile.net/preview/3354020/)
 2. [Data extraction](https://en.wikipedia.org/wiki/Data_extraction)
+3. [Введение в ETL](http://bourabai.ru/tpoi/olap01-9.htm#13)
 
 </details>
 
