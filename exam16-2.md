@@ -2,9 +2,16 @@
 
 ### Реферат к лекции 16 (32). [Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16).
 
+<details>
+<summary>ИДБ-19-**</summary>
+
 **Выполнил:** [Рыкалов Андрей ИДБ-19-06](https://github.com/WirexiaMini)
 
 **Проверил:** [Утенкова Елена ИДБ-19-06](https://github.com/Youel-jpg)
+
+
+
+</details>
 
 <details>
 <summary>ИДБ-18-**</summary>
