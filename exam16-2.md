@@ -1,7 +1,13 @@
-## Понятия и методы извлечения, очистки и обогащения данных
+## [◀️](https://github.com/stankin/design-part-2/wiki/exam16-1) Понятия и методы извлечения, очистки и обогащения данных [▶️](https://github.com/stankin/design-part-2/wiki/exam16-3)
 
 ### Реферат к лекции 16 (32). [Технологии хранилищ данных](https://github.com/stankin/design-part-2/wiki/lecture16).
 
+**Выполнил:** [Рыкалов Андрей ИДБ-19-06](https://github.com/WirexiaMini)
+
+**Проверил:** [Утенкова Елена ИДБ-19-06](https://github.com/Youel-jpg)
+
+<details>
+<summary>ИДБ-18-07</summary>
 **Выполнил:** Сидоров Михаил ИДБ-18-05
 
 **Проверил:** Гулан Адриан ИДБ-18-08
@@ -68,3 +74,5 @@
 [Обзор инструментов качества данных](https://habr.com/ru/post/548398/)
 
 [Введение в ETL](http://bourabai.ru/tpoi/olap01-9.htm#13)
+
+</details>
