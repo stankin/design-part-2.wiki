@@ -2,9 +2,9 @@
 
 ### Реферат к лекции 4 "Управление сроками" [✋](https://github.com/stankin/design-part-2/wiki/lecture04)
 
-> Выполнил [Дмитренко Сергей Сергеевич, ИДБ-18-07](https://github.com/Lamysa/dmitrenko.github.io)
+Выполнила [Шуткова Алина, ИДБ-19-06](https://github.com/shutkxva)
 
-> Проверил [Маслова Яна, ИДБ-18-07](https://github.com/00JaD00/YanaMaslova.github.io)
+Проверил 
 
 ## Совещание
 
