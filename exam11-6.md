@@ -33,17 +33,7 @@ Data Definition Language (DDL) – это группа операторов оп
 | CREATE |Создание |CREATE TABLE <Имя_таблицы> (<имя_столбца>, <тип_данных>, ... )|
 | ALTER | Изменение |ALTER TABLE <Имя_таблицы> ADD <имя_столбца>, <тип_данных>, ... |
 | DROP | Удаление |DROP TABLE <Имя_таблицы>|
-| MERGE | Cлияние данных | MERGE <Основная таблица>
-                USING <Таблица или запрос источника> 
-                ON <Условия объединения>
-                [ WHEN MATCHED [ AND <Доп. условие> ]
-                        THEN <UPDATE или DELETE>
-                [ WHEN NOT MATCHED [ AND Доп. условие> ]
-                        THEN <INSERT> ]
-                [ WHEN NOT MATCHED BY SOURCE [ AND <Доп. условие> ]
-                        THEN <UPDATE или DELETE> ] [ ...n ] 
-                [ OUTPUT ]
-        ;|
+| MERGE | Cлияние данных | MERGE <Основная таблица> USING <Таблица или запрос источника> ON <Условия объединения>|
 
 ![DDL](https://user-images.githubusercontent.com/92217942/204087457-a89e5936-6525-4107-ac0e-30ff0010e6c7.png)
 Рис.1.Пример операторов DDL
