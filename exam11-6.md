@@ -61,8 +61,9 @@ Data Control Language (DCL) – группа операторов определ
 | REVOKE| Отзыв выданных разрешений |REVOKE <Возможности> ON <Имя_таблицы> TO <Пользователь>|
 | DENY | Выдача запрет, имеющий приоритет над разрешением|DENY  <Возможности> ON <Имя_таблицы> TO <Пользователь>|
                    
-![Пример](https://github.com/Kikucha/Kikucha.github.io/blob/master/IMAGE/%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0.png?raw=true)           
-Рисунок 1. Пример выполнения различных операций
+![Пример]
+![DCL](https://user-images.githubusercontent.com/92217942/204088492-b3fe84f1-5187-4ea5-b72f-f1214fa268e6.png)        
+Рисунок 3. Пример операторов DCL
 
 Список литературы: 
 * [Что такое DDL, DML, DCL и TCL](https://info-comp.ru/what-is-ddl-dml-dcl-tcl)
