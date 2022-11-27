@@ -66,9 +66,6 @@ Data Control Language (DCL) – группа операторов определ
 | GRANT | Выдача разрешения на определённые операции с объектом |GRANT <Возможности> ON <Имя_таблицы> TO <Пользователь>|
 | REVOKE| Отзыв выданных разрешений |REVOKE <Возможности> ON <Имя_таблицы> TO <Пользователь>|
 | DENY | Выдача запрет, имеющий приоритет над разрешением |DENY  <Возможности> ON <Имя_таблицы> TO <Пользователь>|
-| COMMIT | Оператор успешного завершения транзакции | BEGIN TRANSACTION WORK; ... COMMIT WORK;|
-| ROLLBACK | Отмена транзакции | BEGIN TRANSACTION WORK; ... ROLLBACK WORK;|
-| SAVEPOINT (SAVE) | Точка сохранения | SAVEPOINT <имя_точки_сохранения>|
                    
 ![DCL](https://user-images.githubusercontent.com/92217942/204088492-b3fe84f1-5187-4ea5-b72f-f1214fa268e6.png)        
 Рисунок 3. Пример основных операторов DCL
