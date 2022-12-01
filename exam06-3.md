@@ -38,13 +38,11 @@
 ![image](https://user-images.githubusercontent.com/115180868/205124207-fb21d001-6ee1-4544-9a36-01accea3d963.png)
 
 ### Примеры используемых инструментов
-1. FDD Tools. <p>
+**1. FDD Tools.** <p>
 Мультиплатформенное приложение, поддерживающее гибкую методологию управления проектами.
-2. CASE Spec. <p>
+**2. CASE Spec.** <p>
 Коммерческий корпоративный инструмент для функционально-ориентированной разработки.
 
 ### Источники информации:
 1. [Разработка, управляемая функциями](https://ru.wikibrief.org/wiki/Feature-driven_development)
-2. [Методологии разработки](https://www.weblineindia.com/blog/top-15-software-development-methodologies/#sdm9)
-3. [worksolutions: driven development](https://worksolutions.ru/blog/driven-development/)
-3. [Википедия](https://ru.wikipedia.org/wiki/Feature_driven_development)
+2. [Википедия](https://ru.wikipedia.org/wiki/Feature_driven_development)
