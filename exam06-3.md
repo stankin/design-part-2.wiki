@@ -46,7 +46,7 @@
 Коммерческий корпоративный инструмент для функционально-ориентированной разработки.
 
 ### Источники информации:
-1. [Разработка, управляемая функциями](https://ru.wikibrief.org/wiki/Feature-driven_development)
-2. [Википедия](https://ru.wikipedia.org/wiki/Feature_driven_development)
-3. [Future Driven Development](https://studme.org/184188/informatika/feature_driven_development?ysclid)
-4. [Методология разработки](https://studwood.net/571459/informatika/feature_driven_development?ysclid)
+1. [Future Driven Development](https://studme.org/184188/informatika/feature_driven_development?ysclid)
+2. [Разработка, управляемая функциями](https://ru.wikibrief.org/wiki/Feature-driven_development)
+3. [Методология разработки](https://studwood.net/571459/informatika/feature_driven_development?ysclid)
+4. [Википедия](https://ru.wikipedia.org/wiki/Feature_driven_development)
