@@ -1,5 +1,5 @@
 # Инженерия в разработке, управляемой функциональностью (FDD)
-## Реферат к лекции 6 (22). [Управление конфигурацией](https://github.com/stankin/design-part-2/wiki/lecture06)
+### Реферат к лекции 6 (22). [Управление конфигурацией](https://github.com/stankin/design-part-2/wiki/lecture06)
 
 **Выполнил:** [Цициашвили Софья](https://github.com/tzisd) ИДБ-19-06
 
