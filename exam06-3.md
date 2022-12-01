@@ -46,3 +46,4 @@
 ### Источники информации:
 1. [Разработка, управляемая функциями](https://ru.wikibrief.org/wiki/Feature-driven_development)
 2. [Википедия](https://ru.wikipedia.org/wiki/Feature_driven_development)
+3. [Future Driven Development](https://studme.org/184188/informatika/feature_driven_development?ysclid=lb5j81q99u78837113)
