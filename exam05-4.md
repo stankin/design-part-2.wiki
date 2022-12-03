@@ -61,5 +61,5 @@ SCRUM - методология гибкой разработки ПО, кото�
 # Источники:
 1. [Лекция 5. Управление требованиями, изменениями, инцидентами](https://github.com/stankin/design-part-2/wiki/lecture05)
 2. [Что такое управление релизами?](https://translated.turbopages.org/proxy_u/en-ru.ru.236034d1-638b6b75-9014b835-74722d776562/https/www.zoho.com/sprints/what-is-release-management.html)
-3. https://simpleone.ru/glossary/ci-cd-cd-continuous-integration-continuous-delivery-continuous-deployment/
-4. https://habr.com/ru/post/247319/
+3. [CI/CD/CD. Continuous Integration / Continuous Delivery / Continuous Deployment](https://simpleone.ru/glossary/ci-cd-cd-continuous-integration-continuous-delivery-continuous-deployment/)
+4. [Гибкая методология разработки “Scrum”](https://habr.com/ru/post/247319/)
