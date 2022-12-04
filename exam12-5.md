@@ -111,3 +111,4 @@
 
 ## :golf: Список используемых источников:
 * [UML Object Diagram](https://www.tutorialspoint.com/uml/uml_object_diagram.htm)
+* [Wiki](https://en.wikipedia.org/wiki/Object_diagram)
