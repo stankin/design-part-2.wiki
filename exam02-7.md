@@ -115,8 +115,8 @@
 ## Список используемых источников
 
 1. [APS-системы — статья](https://www.tadviser.ru/index.php/Статья:APS_(Advanced_Planning_and_Scheduling)_-_система_синхронного_планирования).
-2. (APS (Advanced Planning and Scheduling) – особенности и преимущества)[APS — Википедия](https://ru.wikipedia.org/wiki/Advanced_Planning_%26_Scheduling).
-3. (https://adeptik.com/blog/advanced-planning-and-scheduling-osobennosti-i-preimushchestva/)
+2. [APS — Википедия](https://ru.wikipedia.org/wiki/Advanced_Planning_%26_Scheduling).
+3. [APS (Advanced Planning and Scheduling) – особенности и преимущества](https://adeptik.com/blog/advanced-planning-and-scheduling-osobennosti-i-preimushchestva/)
 3. [EAM — Википедия](https://ru.wikipedia.org/wiki/Enterprise_asset_management).
 4. [Система класса EAM](http://lmsoft.ru/products/eam/).
 5. [Внедрение EAM-систем](https://pro-spo.ru/erp/2069-eam-).
