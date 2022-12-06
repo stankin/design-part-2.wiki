@@ -126,3 +126,4 @@ APS-системы представляют собой модульные инф
 5. [Система класса EAM](http://lmsoft.ru/products/eam/).
 6. [Внедрение EAM-систем](https://pro-spo.ru/erp/2069-eam-).
 7. [EAM Системы — общий обзор](http://ocnova.ru/eam-sistemy-obshhij-obzor/).
+8. [Soware](https://soware.ru/)
