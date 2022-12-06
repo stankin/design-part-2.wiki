@@ -107,12 +107,12 @@ APS-системы представляют собой модульные инф
 * стратегически планировать работы и закупочную деятельность, сокращая время простоя ресурсов (людей и техники) и добиваясь выгодных ценовых предложений за счет консолидации закупок;
 * принимать обоснованные стратегические решения при планировании приобретения и списания активов.
 
-Примеры EAM-систем
-*[NERPA EAM](https://soware.ru/products/nerpa-eam)
-*[Ellipse EAM](https://soware.ru/products/ellipse-eam)
-*[Галактика EAM](https://soware.ru/products/galaktika-eam)
-*[HubEx](https://soware.ru/products/hubex)
-*[Global-EAM](https://soware.ru/products/global-eam)
+###Примеры EAM-систем:
+* [NERPA EAM](https://soware.ru/products/nerpa-eam)
+* [Ellipse EAM](https://soware.ru/products/ellipse-eam)
+* [Галактика EAM](https://soware.ru/products/galaktika-eam)
+* [HubEx](https://soware.ru/products/hubex)
+* [Global-EAM](https://soware.ru/products/global-eam)
 
 
 **Внедрение EAM-решения** наиболее эффективно в горнодобывающей промышленности, металлургии, нефтяной и газовой промышленности, энергетике, машиностроении и других производственных сферах деятельности.
