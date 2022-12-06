@@ -89,7 +89,7 @@ APS-системы представляют собой модульные инф
 * контроль использования и возврата инструментов, материалов и запасных частей для выполнения нарядов;
 * ведение реестра поставщиков и контрактов.
 
-![image](https://user-images.githubusercontent.com/57216951/168278442-f6eebbca-be4f-40b2-a783-9d933956b7e6.png)
+![image](https://www.softexpert.com/wp-content/webp-express/webp-images/uploads/2016/09/framework-eam-2.png.webp)
 
 ### [В результате внедрения EAM-систем на первом этапе решаются следующие базовые задачи](https://pro-spo.ru/erp/2069-eam-):
 
