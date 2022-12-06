@@ -114,7 +114,7 @@ APS-системы представляют собой модульные инф
 1. [APS-системы — статья](https://www.tadviser.ru/index.php/Статья:APS_(Advanced_Planning_and_Scheduling)_-_система_синхронного_планирования).
 2. [APS — Википедия](https://ru.wikipedia.org/wiki/Advanced_Planning_%26_Scheduling).
 3. [APS (Advanced Planning and Scheduling) – особенности и преимущества](https://adeptik.com/blog/advanced-planning-and-scheduling-osobennosti-i-preimushchestva/)
-4. [APS](https://integral-russia.ru/2019/05/06/osnovnye-otlichiya-podhodov-pri-vnedrenii-sistem-planirovaniya-proizvodstva-v-rossii-i-za-rubezhom/)
+4. [Основные отличия подходов при внедрении систем планирования производства в России и за рубежом](https://integral-russia.ru/2019/05/06/osnovnye-otlichiya-podhodov-pri-vnedrenii-sistem-planirovaniya-proizvodstva-v-rossii-i-za-rubezhom/)
 5. [Система класса EAM](http://lmsoft.ru/products/eam/).
 6. [Внедрение EAM-систем](https://pro-spo.ru/erp/2069-eam-).
 7. [EAM Системы — общий обзор](http://ocnova.ru/eam-sistemy-obshhij-obzor/).
