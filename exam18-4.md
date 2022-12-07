@@ -2,9 +2,9 @@
 
 ### Реферат к лекции 18 (34) [Аналитические и экспертные системы](https://github.com/stankin/design-part-2/wiki/lecture18)
 
-#### Выполнил: [Белобородов Д.М.](https://github.com/anyssusanoo/Shumaroz)
+#### Выполнил: [Белобородов Д.М.](https://github.com/Shumaroz), ИДБ-19-05
 
-#### Проверила: [Чуйко В.М.](https://github.com/ChuikoVeronika)
+#### Проверила: [Чуйко В.М.](https://github.com/ChuikoVeronika), ИДБ-19-05
 
 
 ## 📃 Краткий теоретический обзор
