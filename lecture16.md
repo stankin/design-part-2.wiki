@@ -14,9 +14,11 @@
 "Иванкин Федор")
 * [x] [📝 Технологии извлечения, преобразования, загрузки (ETL).](https://github.com/stankin/design-part-2/wiki/exam16-4 
 "Шерматова")
-* [x] [📝 Понятие и технологии обработки больших данных..](https://github.com/stankin/design-part-2/wiki/exam16-5 
+* [x] [📝 Понятие и технологии обработки больших данных.](https://github.com/stankin/design-part-2/wiki/exam16-5 
 "Журавлев")
+* [x] [📝 Понятие, назначение и технологии сервисной шины предприятия (ESB).](https://github.com/stankin/design-part-2/wiki/exam16-6)
 
 **ДОПОЛНИТЕЛЬНО**
 * [📃 Качество данных. Основные данные. Обмен данными характеристик. Словарь](https://docs.cntd.ru/document/1200088546 "Техэксперт")
 * [📃 Качество данных. Основные данные. Структура управления качеством](https://docs.cntd.ru/document/1200114272 "Техэксперт")
+* [💬 ИНТЕГРАЦИЯ ПРИЛОЖЕНИЙ (ESB, MQ)](https://datareon.ru/products/integratsiya-prilozheniy-esb-mq/)
