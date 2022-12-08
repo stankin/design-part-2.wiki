@@ -111,7 +111,7 @@ APS-системы представляют собой модульные инф
 * [NERPA EAM](https://soware.ru/products/nerpa-eam)
 * [Ellipse EAM](https://soware.ru/products/ellipse-eam)
 * [Галактика EAM](https://soware.ru/products/galaktika-eam)
-* [HubEx](https://soware.ru/products/hubex)
+* [Infor EAM](https://soware.ru/products/infor-eam)
 * [Global-EAM](https://soware.ru/products/global-eam)
 
 
