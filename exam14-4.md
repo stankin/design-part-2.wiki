@@ -1,10 +1,10 @@
 ## Шаблоны объектно-ориентированного программирования
 
-### Реферат к лекции 14(30). [Шаблоны проектирования программ и баз данных](https://github.com/stankin/design-part-2/wiki/lecture14).
+### Реферат к лекции 14-4. [Шаблоны проектирования программ и баз данных](https://github.com/stankin/design-part-2/wiki/lecture14).
 
-**Выполнил:** [Крючков Павел](https://github.com/bagofpockets)
+**Выполнил:** [Вальков Михаил](https://github.com/Priotrit)
  
-**Проверила:** [Парфенова Анастасия](https://github.com/Parofeen)
+**Проверила:** [Алейник Александр](https://github.com/TriplG)
 
 ***
 
