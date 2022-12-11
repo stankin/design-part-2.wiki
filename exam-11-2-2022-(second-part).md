@@ -3,6 +3,7 @@
 ***
 
 **Проверила:** [Никитина А.С. ИДБ-19-05](https://github.com/LinaWandel)
+
 **Выполнил:** [Алаев К.В. ИДБ-19-05](https://github.com/alaev-dev)
 
 ***
