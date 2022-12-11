@@ -106,6 +106,9 @@ Agile-команда имеет общую цель и достигает ее �
 
 * [Agile: оценка и планирование проектов - Майк Кон 2018](https://cdn.dasreda.ru/storage-data/48f991d6-8863-4dc7-b5cd-c715de8421c1/agile-ocenka-i-planirovanie-proektov-53886.pdf)
 
+* [Пример использования методологии Agile](https://in-scale.ru/blog/agile-metodologiya/)
+
+
 </details>
 <details>
 <summary>ИДБ-18-**</summary>
