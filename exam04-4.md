@@ -1,6 +1,8 @@
 ##  Планирование сроков в гибкой разработке программных средств.                                 
 ### Реферат к лекции 4 (20). [Управление сроками](https://github.com/stankin/design-part-2/wiki/lecture04)
 
+<details>
+<summary>ИДБ-18-**</summary>
 **Выполнил:** [Заливалов А.Ю. ИДБ-18-07](https://github.com/AlekseyGitPub/aleksey.github.io)
 
 **Проверил:** [Пацюк В.В. ИДБ-18-07](https://github.com/NAF-FLY/vadim.github.io)
@@ -234,3 +236,4 @@ Agile-команды участвуют в планировании на тре�
 * [Agile: оценка и планирование проектов - Майк Кон 2018](https://cdn.dasreda.ru/storage-data/48f991d6-8863-4dc7-b5cd-c715de8421c1/agile-ocenka-i-planirovanie-proektov-53886.pdf)
 
 * [Agile: метод управления проектами - Блок Platrum](https://platrum.ru/blog/agile-metod-upravleniya-proektami/)
+</details>
