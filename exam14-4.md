@@ -199,6 +199,5 @@
 - [Третий](https://habr.com/ru/post/136766/)
 - [Четвёртый](https://oracle-patches.com/db/sql/когда-используются-пакеты-package-pl-sql-на-примере)
 - [Пятый](http://www.oraclebi.ru/files/presentations/imelnikov/oop_plsql.pdf)
-- [Шестой]()
-- [Седьмой]()
+
 
