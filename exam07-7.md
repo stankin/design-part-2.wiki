@@ -68,20 +68,11 @@ DFD представляет более подробное представле�
 ![image](https://psv4.userapi.com/c240331/u143870872/docs/d13/fa15ade2cbce/03_A2.png?extra=n5O_6yi75ZdQdWjwWjp2RwFhD0tp9n07GAi2tJbE3uw0mcArgT3h1ZZlOc4bcZgO2n26rcYXgz2mxx1SOWw4uq7fE5YihOelLwvSzFTMxvB2to42FEOnEvTOCS5CidSAb83HP4X_Ea3M5dvT9R7nBD4)
 
 
-
-
-
-
-
-
-
-
-
-
 ## Ссылки и ресурсы
 1. [Методология IDEF0](http://projectimo.ru/biznes-processy/idef0.html#i)
 2. [Декомпозиция](https://ru.wikipedia.org/wiki/Декомпозиция)
 3. [Структура модели бизнес-процессов](https://www.businessstudio.ru/wiki/docs/current/doku.php/ru/csdesign/bpmodeling/struct)
+4. [Диаграмма потока данных](https://www.cybermedian.com/ru/data-flow-diagram-a-comprehensive-tutorial/)
 
 
 
