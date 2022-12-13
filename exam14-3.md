@@ -1,8 +1,8 @@
 # Шаблоны поддержания целостности данных (ACID, BASE)
 ### Реферат к лекции 14 [Шаблоны проектирования программ и баз данных](https://github.com/stankin/design-part-2/wiki/lecture14)
 
-####  Выполнил: [Гулан Адриан](https://github.com/Adrianechhh/GulanA), ИДБ-18-08
-####  Проверил: [Сидоров Михаил](https://github.com/SidorovMiha?tab=repositories), ИДБ-18-05
+####  Выполнил: [Веселов Илья](https://github.com/yananoku), ИДБ-19-06
+####  Проверил: [Коньков Антон](https://github.com/Notkokk), ИДБ-19-06
 
 ---
 ## ACID
