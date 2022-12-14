@@ -1,9 +1,9 @@
 ## Иерархическая и фасетная классификация.
 ### Реферат к лекции 15 (31). [Технологии нормативно-справочной информации](https://github.com/stankin/design-part-2/wiki/lecture15)
 
-**Выполнил: [Тиняков Даниил](https://github.com/TinyakovD)**
+**Выполнил: [Токарев Арсений ИДБ 19-07](https://github.com/asdsa7)**
  
-**Проверила: [Позднышева Дарья](https://github.com/DaryaPozdnysheva)**
+**Проверила: [Каргин Алексей ИДБ 19-07](https://github.com/Zinaus)**
 
 --------
 
