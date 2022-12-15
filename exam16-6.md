@@ -63,9 +63,9 @@ ESB позволяет самостоятельно вносить какие-т
 
 ## ПО, реализующие архитектуру EBS
 
-* IBM IIB
+* [IBM IIB](https://wiki2.org/en/IBM_Integration_Bus)
 
-* Red Hat JBoss Fuse
+* [Red Hat JBoss Fuse](https://en.wikipedia.org/wiki/Fuse_ESB)
 
 * [Mule ESB](https://ru.wikipedia.org/wiki/MuleESB)
 
