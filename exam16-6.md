@@ -71,6 +71,6 @@ ESB позволяет самостоятельно вносить какие-т
 
 * [Oracle Service Bus](https://ru.wikipedia.org/wiki/Oracle_Enterprise_Service_Bus)
 
-* Apache ServiceMix
+* [Apache ServiceMix](https://ru.wikipedia.org/wiki/Apache_ServiceMix)
 
-* Apache Camel
+* [Apache Camel](https://ru.wikipedia.org/wiki/Apache_Camel) (фреймворк для разработки интеграционных решений, в том числе и для разработки ESB)
