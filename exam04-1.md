@@ -97,7 +97,8 @@
 
 ### Источники
 
-1. [Технология иерархической структуры работ](http://projectimo.ru/planirovanie-proekta/ierarkhicheskaya-struktura-rabot-proekta.html).
+1. [Иерархическая структура работ](https://ru.wikipedia.org/wiki/%D0%98%D0%B5%D1%80%D0%B0%D1%80%D1%85%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D1%80%D0%B0%D0%B1%D0%BE%D1%82).
 2. [Что такое иерархическая структура работ и как с её помощью эффективно реализовать проект](https://netology.ru/blog/02-2022-what-is-wbs).
-3. [Сетевое планирование](http://upr-proektom.ru/setevoe-planirovanie).
-4. [Сетевое планирование в управлении проектами. Сетевое планирование](https://www.evkova.org/kursovye-raboty/setevoe-planirovanie-v-upravlenii-proektami-setevoe-planirovanie).
+3. [Преимущества Иерархической Структуры Работ (WBS) для менеджеров ИТ проектов](https://habr.com/ru/post/327872/).
+4. [Сетевое планирование](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B5_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5).
+5. [Этап сетевого планирования проекта](http://projectimo.ru/planirovanie-proekta/setevoe-planirovanie.html).
