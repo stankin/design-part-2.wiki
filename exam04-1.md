@@ -1,6 +1,6 @@
 # Иерархическая структура работ и сетевое планирование
 
-### Реферат к лекция 4 (20) [Управление сроками](https://github.com/stankin/design-part-2/wiki/lecture04)
+### Реферат к лекции 4 (20) [Управление сроками](https://github.com/stankin/design-part-2/wiki/lecture04)
 
 #### Выполнил: [Ращенко Алексей](https://github.com/Deztract) 
 
