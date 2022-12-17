@@ -102,7 +102,11 @@ Data Vault можно описать, как **ориентированный н
 ## Список используемых источников
 
 [Введение в Data Vault](https://habr.com/ru/post/348188/)
+
 [Что такое Data Vault: моделирование КХД для архитектора Big Data](https://www.bigdataschool.ru/bigdata/what-is-data-vault.html)
+
 [DATA VAULT 2.0](https://www.diasoft.ru/gallery/PDF/Data_Vault_2.0_fin.pdf)
+
 [Пример проектирования модели "Свод данных"](https://intuit.ru/studies/courses/599/455/lecture/10179?page=3)
+
 [Data Lake – от теории к практике. Сказ про то, как мы строим ETL на Hadoop](https://habr.com/ru/company/tinkoff/blog/259173/)
