@@ -95,12 +95,12 @@
 
 ### Источники:
 
-[Системы классификации](http://dit.isuct.ru/IVT/BOOKS/IS/IS1/inform/glaves/glava2/gl_2_2.files/image001.jpg)
+[Технологии нормативно-справочной информации](https://okoff.github.io/oop/Лекции/2020-1/L2_15_20210412.pdf)
 
-[Методы классификации](https://studfile.net/preview/6354093/page:2/)
+[Системы классификации](http://dit.isuct.ru/IVT/BOOKS/IS/IS1/inform/glaves/glava2/gl_2_2.files/image001.jpg)
 
 [Методы классификации](http://villian2008.narod.ru/5.htm)
 
-[Технологии нормативно-справочной информации](https://okoff.github.io/oop/Лекции/2020-1/L2_15_20210412.pdf)
+[Сущность и виды классификации](https://studfile.net/preview/6354093/page:2/)
 
-[Сущность и виды](https://studme.org/211165/matematika_himiya_fizik/suschnost_vidy_klassifikatsiy)
+
