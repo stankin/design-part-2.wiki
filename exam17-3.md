@@ -1,4 +1,4 @@
-<spoiler>
+<details>
 # Понятия системы реального времени и интеллектуального агента.
 
 ### Реферат к лекции 17 "Высоконагруженные системы и системы реального времени." [✋](https://github.com/stankin/design-part-2/wiki/lecture17)
@@ -112,4 +112,4 @@
 * [Агент и среда](https://lpgenerator.ru/blog/2016/09/02/intellektualnye-agenty-vzglyad-na-optimizaciyu-konversii-s-tochki-zreniya-ai/)
 * [Характеристики СРВ](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8)
 * [Определение СРВ](http://hpc-education.ru/files/lectures/2011/elsukova/lectures/lec/lec1.html)
-</spoiler>
+</details>
