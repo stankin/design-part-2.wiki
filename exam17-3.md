@@ -120,7 +120,7 @@ Tmin < T < Tmax, где:
 * [Характеристики СРВ](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8)
 * [Определение СРВ](http://hpc-education.ru/files/lectures/2011/elsukova/lectures/lec/lec1.html)
 * [Понятие систем реального времени](https://ssau.ru/files/resources/sotrudniki/rts2008.pdf)
-* [Интеллектуальные агенты](http://ermak.cs.nstu.ru/neurotech/html/metodmat/ist2016/Lec_16.pdf)](http://ermak.cs.nstu.ru/neurotech/html/metodmat/ist2016/Lec_16.pdf)
+* [Интеллектуальные агенты](http://ermak.cs.nstu.ru/neurotech/html/metodmat/ist2016/Lec_16.pdf)
 
 ---
 
