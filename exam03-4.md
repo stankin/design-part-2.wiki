@@ -4,9 +4,9 @@
 
 ###  Реферат к лекции 3 (4). [Вертикальные и горизонтальные взаимодействия.](https://github.com/stankin/design-part-2/wiki/lecture03)
 
-**Выполнил:** [Тараканов Владислав ИДБ-19-06](https://github.com/ProteinPower)
+**Выполнил:** [Кордабовский Глеб ИДБ-19-06](https://github.com/SayZ2Me)
 
-**Проверил:** [Кордабовский Глеб ИДБ-19-06](https://github.com/SayZ2Me)
+**Проверил:** [Тараканов Владислав ИДБ-19-06](https://github.com/ProteinPower)
 
 ## Выталкивающее производство (англ. push production)
 
