@@ -130,9 +130,6 @@
 
 ## Источники
 [Единая система классификации и кодирования технико-экономической информации. Термины и определения. ГОСТ 17369-85](https://meganorm.ru/Data2/1/4294743/4294743827.pdf)
-
 [Методы классификации](https://studfile.net/preview/2779807/page:20/)
-
 [Системы классификации](https://gb.ru/blog/sistemy-klassifikatsii-informatsii/)
-
 [Применение методов упорядочивания](https://rsatu.ru/upload/medialibrary/299/Pr.-zan.-6_Primenenie-metodov-uporyadocheniya.pdf)
