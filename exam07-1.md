@@ -3,7 +3,7 @@
 ***
 **Реферат к лекции 7 (1): [Понятия черного и белого ящика в моделировании.](https://github.com/stankin/design-part-2/wiki/lecture07)**
 ## Выполнил: [Плотникова Дарья](https://github.com/Darina-Plotnikova/ConduitBot)
-## Проверил: [Маркин Никита](https://github.com/MarkinNikita/MARKIN)
+## Проверил: Ле Тхи Хань Хуен
 ## Группа [ИДБ-19-05]
 ***
 # Понятия черного и белого ящика в моделировании.
