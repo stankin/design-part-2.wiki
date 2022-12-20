@@ -28,7 +28,7 @@
 * **сервисные программы** (внешние утилиты), обеспечивающие ряд дополнительных возможностей по обслуживанию информационной системы. 
 
 <p align="center">
-<img src="https://github.com/karinakanonik/karinakanonik.github.io/blob/main/реферат/07_01.gif" width="500">
+<img src="https://www.vsavm.by/knigi/kniga3/img/img_44.jpg">
 </p>
 
 ## Классификации СУБД
