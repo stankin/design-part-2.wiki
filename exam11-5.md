@@ -197,10 +197,7 @@
 
 ## Сравнение известных СУБД
 
-<p align="center">
-<img src="с/blob/main/реферат/10.png" width="600">
-</p> 
-
+![](https://ltdfoto.ru/images/2023/01/20/BD.png)
 ***
 
 ## Источники
