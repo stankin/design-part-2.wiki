@@ -156,9 +156,7 @@
 
 На данный момент файл-серверная технология считается устаревшей, а её использование в крупных информационных системах — недостатком.
 
-[<p align="center">
-<img src="https://github.com/karinakanonik/karinakanonik.github.io/blob/main/реферат/8.png" width="400">
-</p>](http://ok-t.ru/life-prog/baza1/100122576191.files/image004.jpg)
+![](https://cf2.ppt-online.org/files2/slide/z/ZVCMBwIagnjE08qTvbLtAX4UyudF16keJYRN2i9Hl/slide-2.jpg)
 
 >Примеры: 
 >* Microsoft Access. 
