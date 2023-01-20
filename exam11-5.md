@@ -143,9 +143,6 @@
 
 * **Распределённые СУБД** (части СУБД могут размещаться не только на одном, но на двух и более компьютерах).
 
-<p align="center">
-<img src="https://github.com/karinakanonik/karinakanonik.github.io/blob/main/реферат/7.jpg" width="400">
-</p>
 
 ### **По способу доступа к БД**
 
@@ -159,9 +156,9 @@
 
 На данный момент файл-серверная технология считается устаревшей, а её использование в крупных информационных системах — недостатком.
 
-<p align="center">
+[<p align="center">
 <img src="https://github.com/karinakanonik/karinakanonik.github.io/blob/main/реферат/8.png" width="400">
-</p>
+</p>](http://ok-t.ru/life-prog/baza1/100122576191.files/image004.jpg)
 
 >Примеры: 
 >* Microsoft Access. 
@@ -177,9 +174,7 @@
 
 Достоинства: потенциально более низкая загрузка локальной сети; удобство централизованного управления; удобство обеспечения таких важных характеристик, как высокая надёжность, высокая доступность и высокая безопасность.
 
-<p align="center">
-<img src="https://github.com/karinakanonik/karinakanonik.github.io/blob/main/реферат/9.png" width="400">
-</p>
+![](https://habrastorage.org/webt/yt/ym/f1/ytymf18shc3tzim_vdvpocuq8qy.png)
 
 >Примеры: 
 >* Oracle Database.
@@ -203,7 +198,7 @@
 ## Сравнение известных СУБД
 
 <p align="center">
-<img src="https://github.com/karinakanonik/karinakanonik.github.io/blob/main/реферат/10.png" width="600">
+<img src="с/blob/main/реферат/10.png" width="600">
 </p> 
 
 ***
